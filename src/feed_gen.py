@@ -1,12 +1,13 @@
 import json
 import os
-from dataclasses import asdict, dataclass
+from dataclasses import asdict, dataclass, field
 from datetime import datetime
 
 from feedgen.feed import FeedGenerator
 
 from src.config import (
     BASE_URL,
+    EPISODES_DIR,
     EPISODES_INDEX_PATH,
     FEED_XML_PATH,
     PODCAST_AUTHOR,
@@ -25,6 +26,14 @@ class EpisodeMeta:
     mp3_path: str  # relative path, e.g. episodes/2026-07-02.mp3
     mp3_bytes: int
     pub_date: str  # ISO 8601 datetime string, timezone-aware
+    # What the episode actually contained. Used to stop links and stories
+    # repeating across days, and so a review doesn't have to reverse-engineer
+    # the outlets from the script or the sent emails.
+    stories: list[dict] = field(default_factory=list)  # headline, source, topic, link
+    toolkit: list[dict] = field(default_factory=list)  # tool, link
+    joke: str = ""
+    national_day: str = ""
+    voice: str = ""
 
 
 def _load_index() -> list[dict]:
@@ -36,17 +45,34 @@ def _load_index() -> list[dict]:
 
 def _save_index(episodes: list[dict]) -> None:
     with open(EPISODES_INDEX_PATH, "w") as f:
-        json.dump(episodes, f, indent=2)
+        json.dump(episodes, f, indent=2, ensure_ascii=False)
 
 
 def _apply_retention(episodes: list[dict]) -> list[dict]:
     episodes = sorted(episodes, key=lambda e: e["date"], reverse=True)
-    keep, drop = episodes[:RETENTION_EPISODES], episodes[RETENTION_EPISODES:]
-    for ep in drop:
-        mp3 = ep.get("mp3_path")
-        if mp3 and os.path.exists(mp3):
-            os.remove(mp3)
+    keep = episodes[:RETENTION_EPISODES]
+    # Delete every MP3 the kept index doesn't reference - not just the ones
+    # dropped this run. Files that fell out of the index some other way
+    # (14 from July were sitting in the repo) otherwise stay forever.
+    referenced = {os.path.basename(ep["mp3_path"]) for ep in keep}
+    if os.path.isdir(EPISODES_DIR):
+        for name in os.listdir(EPISODES_DIR):
+            if name.endswith(".mp3") and name not in referenced:
+                os.remove(os.path.join(EPISODES_DIR, name))
     return keep
+
+
+def latest_episode() -> dict | None:
+    episodes = _load_index()
+    return max(episodes, key=lambda e: e["date"]) if episodes else None
+
+
+def episode_exists(date_str: str) -> bool:
+    return any(e["date"] == date_str for e in _load_index())
+
+
+def recent_episodes(n: int) -> list[dict]:
+    return sorted(_load_index(), key=lambda e: e["date"], reverse=True)[:n]
 
 
 def _build_rss(episodes: list[dict]) -> None:

@@ -96,12 +96,18 @@ def _tldr_ai_items(hours: int) -> list[Item]:
     return items
 
 
-def fetch_newsletter_items(hours: int = 24) -> list[Item]:
+NEWSLETTER_NAMES = {"The Rundown AI", "Ben's Bites", "TLDR AI"}
+
+
+def fetch_newsletter_items(hours: float = 24, exclude_links: set[str] | None = None) -> list[Item]:
+    from src.fetch import normalize_link
+
+    exclude_links = exclude_links or set()
     items = []
     items += _beehiiv_items("The Rundown AI", "https://www.therundown.ai", hours)
     items += _beehiiv_items("Ben's Bites", "https://www.bensbites.com", hours)
     items += _tldr_ai_items(hours)
-    return items
+    return [it for it in items if normalize_link(it.link) not in exclude_links]
 
 
 if __name__ == "__main__":

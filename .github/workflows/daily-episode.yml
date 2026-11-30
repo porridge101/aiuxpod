@@ -2,10 +2,22 @@ name: Daily episode
 
 on:
   schedule:
-    # 19:00 UTC = 5am AEST (Queensland, no DST) Mon-Fri episodes.
-    # Runs Sun-Thu UTC because AEST is UTC+10.
-    - cron: "0 19 * * 0-4"
+    # GitHub's scheduler is best-effort: the old single 19:00 UTC (:00) slot
+    # started a median 4.9h late and up to 9.2h late across Oct-Nov 2026, and
+    # never once within an hour. So: several attempts at off-peak minutes,
+    # starting well before 5am AEST. The first one to run publishes; the rest
+    # see today's episode already exists and stop after a few seconds.
+    # AEST = UTC+10 (Queensland, no DST), so Sun-Thu UTC = Mon-Fri AEST.
+    - cron: "37 14 * * 0-4"  # 00:37 AEST
+    - cron: "11 16 * * 0-4"  # 02:11 AEST
+    - cron: "43 17 * * 0-4"  # 03:43 AEST
+    - cron: "17 19 * * 0-4"  # 05:17 AEST - last-chance safety net
   workflow_dispatch:
+    inputs:
+      force:
+        description: "Regenerate today's episode even if it already exists"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -18,30 +30,51 @@ jobs:
   publish:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      # ref: main (not the triggering commit) so a run that queued behind an
+      # earlier one sees the episode that run just pushed.
+      - uses: actions/checkout@v7
+        with:
+          ref: main
 
-      - uses: actions/setup-python@v5
+      - name: Check whether today's episode already exists
+        id: check
+        run: |
+          TODAY=$(TZ=Australia/Brisbane date +%Y-%m-%d)
+          if [ "${{ inputs.force }}" != "true" ] && python3 -c "import json,sys; sys.exit(0 if any(e['date']=='$TODAY' for e in json.load(open('episodes.json'))) else 1)"; then
+            echo "Episode for $TODAY already published - skipping."
+            echo "skip=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "skip=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - uses: actions/setup-python@v7
+        if: steps.check.outputs.skip != 'true'
         with:
           python-version: "3.12"
           cache: pip
 
       - name: Install dependencies
+        if: steps.check.outputs.skip != 'true'
         run: pip install -r requirements.txt
 
       - name: Run pipeline
+        if: steps.check.outputs.skip != 'true'
         env:
           ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
           GMAIL_APP_PASSWORD: ${{ secrets.GMAIL_APP_PASSWORD }}
+          FORCE_RUN: ${{ inputs.force && '1' || '0' }}
         run: python -m src.run
 
       - name: Commit and push episode
+        if: steps.check.outputs.skip != 'true'
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
-          git add episodes/ feed.xml episodes.json
+          git add -A episodes/ feed.xml episodes.json jokes_used.json
           if git diff --cached --quiet; then
             echo "Nothing to publish (quiet day)."
             exit 0
           fi
-          git commit -m "Episode $(date -u +%Y-%m-%d)"
+          git commit -m "Episode $(TZ=Australia/Brisbane date +%Y-%m-%d)"
+          git pull --rebase origin main
           git push

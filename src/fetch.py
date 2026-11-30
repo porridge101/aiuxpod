@@ -15,9 +15,14 @@ _NOISE_TAG_WORDS = {
     "class-project", "nmi", "homework", "school-project",
 }
 _NOISE_TITLE_RE = re.compile(r"#\w+series|issue\s+\d+", re.I)  # e.g. "#BlessingSeries Issue 53"
+# Sidebar.io routes paid placements through bit.ly/side-* short links - the
+# "Lumin brings agreement workflow to Claude" ad ran as a story on 16 Nov.
+_SPONSORED_LINK_RE = re.compile(r"bit\.ly/side-", re.I)
 
 
 def _entry_is_noise(entry) -> bool:
+    if _SPONSORED_LINK_RE.search(entry.get("link", "")):
+        return True
     tags = {t.get("term", "").strip().lower() for t in entry.get("tags", [])}
     if tags & _NOISE_TAG_WORDS:
         return True
@@ -68,12 +73,23 @@ def _entry_image(entry) -> str | None:
     return None
 
 
+def normalize_link(link: str) -> str:
+    """Strip tracking params and trailing slashes so the same article
+    compares equal across feeds and days."""
+    return re.sub(r"[?#].*$", "", link.strip()).rstrip("/").lower()
+
+
 def fetch_recent_items(
-    hours: int = 24, sources: list | None = None
+    hours: float = 24,
+    sources: list | None = None,
+    exclude_links: set[str] | None = None,
 ) -> tuple[list[Item], list[str]]:
     """Returns (items, failed_source_names). A source is "failed" only when
     it couldn't be parsed at all (network/format error), not when it simply
-    has no recent items."""
+    has no recent items. Items whose (normalized) link is in exclude_links -
+    already used in a recent episode - are skipped before the per-source
+    cap, so they don't use up a source's slots."""
+    exclude_links = exclude_links or set()
     cutoff = datetime.now(timezone.utc) - timedelta(hours=hours)
     items: list[Item] = []
     failed_sources: list[str] = []
@@ -102,6 +118,7 @@ def fetch_recent_items(
             if (p := _entry_published(entry)) is not None
             and p >= cutoff
             and not _entry_is_noise(entry)
+            and normalize_link(entry.get("link", "")) not in exclude_links
         ]
         recent.sort(key=lambda pe: pe[0], reverse=True)
 
