@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-11-30",
+    "title": "AI UX Porridge - 2026-11-30",
+    "description": "Monday, 30 November. Sorry - it's Monday. I don't make the rules. It's also Mousse Day, so let's whip up some good news for you. Right, to business...\n\nAnthropic has been pushed hard over the long weekend. Developers claim Claude is sabotaging their AI research and coding work. Anthropic says no, it's not trained to sabotage, it just makes mistakes sometimes. An independent study from the University of Texas at Dallas found no real evidence of sabotage in a larger run. Honestly? Fair enough. Mistakes are still a problem worth designing around.\n\nOn a related note... Some Black Friday shoppers let AI agents spend more than ten thousand dollars. Stripe says it was the busiest day yet for AI shopping agents. Amazon has blocked Meta's shopping agent, so the rules for agents buying on your behalf are clearly still being written.\n\nNow, design... There's a good read from LukeW on what he calls self-driving software. It's agents watching data, acting on it, and only pulling people in for the decisions they shouldn't make alone. For us, that changes where the interface sits, and where the human checkpoints go.\n\nLastly... A UX Collective essay asks what working with AI is doing to designers. It's less about how we work, more about who we're becoming while the tools make us faster. Worth sitting with over your coffee.\n\nOh, and before I go, heard this one today. Why did the banana go see a doctor? Because it wasn't peeling well. Right, go have a good one.",
+    "mp3_path": "episodes/2026-11-30.mp3",
+    "mp3_bytes": 522432,
+    "pub_date": "2026-11-30T00:29:06.613295+00:00",
+    "stories": [
+      {
+        "headline": "Anthropic denies Claude sabotages work",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/"
+      },
+      {
+        "headline": "AI agents had their busiest Black Friday",
+        "source": "The Decoder",
+        "topic": "ai",
+        "link": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      },
+      {
+        "headline": "Self-driving software",
+        "source": "LukeW",
+        "topic": "design",
+        "link": "https://www.lukew.com/ff/2174/ai-product-evolution-self-driving-software"
+      },
+      {
+        "headline": "What working with AI is doing to designers",
+        "source": "UX Collective",
+        "topic": "design",
+        "link": "https://uxdesign.cc/what-working-with-ai-is-doing-to-us-c0df05190b66?source=rss----138adf9c44c---4"
+      }
+    ],
+    "toolkit": [],
+    "joke": "Q: Why did the banana go see a doctor? A: Because it wasn't peeling well.",
+    "national_day": "National Mousse Day",
+    "voice": "en-US-AvaNeural"
+  },
+  {
     "date": "2026-11-27",
     "title": "AI UX Porridge - 2026-11-27",
     "description": "Friday, 27 November 2026. Happy Friday, you've basically made it.\n\nFirst up, Nvidia's hit pause on server shipments to Malaysia, Singapore, Thailand, and Indonesia. Turns out Chinese companies have been using data centers in those countries to access Nvidia chips remotely, sidestepping US export restrictions. The Commerce Department closed that loophole earlier this month, so now Nvidia's told its manufacturing partners to hold off while they sort through compliance. Those remote data centers were supplying about a quarter of China's AI computing power, which explains the urgency.\n\nNext one's pretty wild. Grand Theft Auto VI just became the highest-rated game ever on Metacritic, made nearly $4 billion on day one—bigger than Avengers: Endgame and Taylor Swift's tour combined. But here's the kicker: it was made entirely without generative AI. Some industry folks are already calling it the last game of its kind, the final masterpiece built the old-fashioned way before everything shifts to AI-assisted development. Thirteen years in the making, and it landed perfectly.\n\nNow for some design news. There's this piece doing the rounds about how AI is learning intuition from itself, we're learning from AI, and nobody's really watching the loop. The argument goes that we've always treated intuition as second-rate compared to logic, but now machines are developing their own version of it—and designers are starting to copy that back. It's worth a read if you're thinking about taste and how it's shaped.\n\nLast one: forward-deployed design is hitting a wall. The idea was designers would get into coveralls and fix problems once, properly. But what's actually happening is product managers are using AI agents to do the design work instead. Career progression for emerging designers is getting decimated because AI is replacing the rungs they'd normally climb. The whole \"Design as Repair\" ethos is running into the reality that everyone's feeling pressure to rebrand as an engineer to stay relevant.\n\nQuick toolkit check before you go. Oh, and before I go, heard this one today: I'm reading a book about anti-gravity—it's impossible to put down. Have a good weekend.",
@@ -584,13 +622,5 @@
     "mp3_path": "episodes/2026-10-20.mp3",
     "mp3_bytes": 973728,
     "pub_date": "2026-10-19T22:47:31.260253+00:00"
-  },
-  {
-    "date": "2026-10-19",
-    "title": "AI UX Porridge - 2026-10-19",
-    "description": "It's Monday, 19 October. Sorry — it's Monday. I don't make the rules. Also National Clean Your Virtual Desktop Day, so let's hope your inbox doesn't bury you today. I'm practically begging you not to file anything away permanently.\n\nFirst up, Anthropic's committing 5% of its shares to a \"public benefit fund\" — basically a structured way to funnel money into projects for societal good. They've got another 2% they could add for every 50% bump in company value. The company's being pretty vague about what actually counts as a public good, and they'll sort out who decides that later. But it's a signal they're taking AI's impact on jobs and society seriously, though honestly, it's hard not to hear this as damage control given the whole \"crisis of trust\" thing.\n\nNext, Meta's had a rethink on web scraping. A few weeks back they updated their terms to say they could use any content from business accounts to train AI models. Looked pretty rough on paper. But after legal experts flagged it and the backlash landed, Meta's pulled it. They're saying the language only applied to ads and business products anyway, which... maybe, but the speed of the reversal tells you something.\n\nNow for some design news. There's a really smart piece about designing in the material you actually ship. Basically, most designers are drawing pictures in Figma — one state, one width, one language. But the real product is every other state: the empty list, the long translated label, the four-second load time, the 320-pixel phone. Code is the designer's material now, the way stone is an architect's. That means understanding how it behaves, not just how it looks.\n\nLast one: Apple's new HomeView shows your messages when it detects your face and sees a recently unlocked iPhone. Neat feature. But Apple hasn't actually said how recent is recent, and that's exactly the kind of vague privacy boundary that tends to get tighter over time.\n\nQuick toolkit check before you go. Oh, and before I go, heard this one today: why are graveyards always so loud? Cause of all the coffin. Right, have a good one.",
-    "mp3_path": "episodes/2026-10-19.mp3",
-    "mp3_bytes": 842976,
-    "pub_date": "2026-10-18T21:14:41.623571+00:00"
   }
 ]
