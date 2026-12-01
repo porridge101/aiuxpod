@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-01",
+    "title": "AI UX Porridge - 2026-12-01",
+    "description": "Tuesday, the first of December. Nothing dramatic about a Tuesday, so let's just get into it. It's also National Christmas Lights Day, so let's hope today's news doesn't leave you in the dark.\n\nBiggest story first... Anthropic's Dario Amodei has called for a speed limit on using AI to build the next generation of models. He wants a 60 to 90 day wait before a frontier model gets used that way. Worth knowing, but the picture's still a bit fuzzy.\n\nElsewhere... Google has backed off its policy that let it train AI on your search history unless you turned the whole history off. Now there's a separate switch, so you can keep your history and still say no to training. That's a pretty good example of a company listening after people push back.\n\nAlso, Amazon has launched Quick Docs, Sheets and Slides, with AI agents that can make tracked edits in your documents. Previews start in December and January.\n\nFor the designers... Lenny's Newsletter ran a solo episode where the host put six frontier models through 25 real tasks. Gemini 4 Neon came out on top, especially for prototyping and app design. The bit I liked most was her Annoyance Bench, which tracks how often she gets frustrated with a model. Benchmarks don't catch that stuff, and it's exactly what we feel in our day-to-day work.\n\nAnd Sidebar published a collection of 86 UI style guides going back to the early 1980s. If you ever need to know how a platform handled a pattern thirty years ago, it's a great rabbit hole.\n\nTo wrap up the news... The AI cryptography scare turned out to be mostly noise. Anthropic's lattice-based results don't break RSA or anything in use today. It's a long-term post-quantum issue, not a this-week problem. Which, honestly, is a relief.\n\nQuick toolkit check before you go. Figma now lets you publish templates for FigJam, Slides and Make, plus skills, to a whole workspace. That's handy if your team keeps reusing the same starting files.\n\nOh, and before I go, heard this one today. I went to a book store and asked the saleswoman where the Self Help section was. She said if she told me, it would defeat the purpose.\n\nThat's me - back tomorrow.",
+    "mp3_path": "episodes/2026-12-01.mp3",
+    "mp3_bytes": 791136,
+    "pub_date": "2026-12-01T05:00:58.506926+00:00",
+    "stories": [
+      {
+        "headline": "Anthropic calls for a speed limit on frontier AI",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown"
+      },
+      {
+        "headline": "Google decouples search history from AI training",
+        "source": "Google AI",
+        "topic": "ai",
+        "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/"
+      },
+      {
+        "headline": "Gemini 4 Neon tops a 25-task model bench",
+        "source": "Lenny's Newsletter",
+        "topic": "design",
+        "link": "https://www.lennysnewsletter.com/p/how-i-ai-my-late-2026-model-bench"
+      },
+      {
+        "headline": "86 UI style guides, preserved in one place",
+        "source": "Sidebar.io",
+        "topic": "design",
+        "link": "https://aresluna.org/ui-style-guides/"
+      },
+      {
+        "headline": "Amazon launches AI-agent productivity apps",
+        "source": "Ars Technica AI",
+        "topic": "tech",
+        "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Figma",
+        "link": "https://www.figma.com/release-notes/?title=publish-templates-and-skills-to-a-workspace"
+      }
+    ],
+    "joke": "I went to a book store and asked the saleswoman where the Self Help section was. She said if she told me, it would defeat the purpose.",
+    "national_day": "National Christmas Lights Day",
+    "voice": "en-GB-ThomasNeural"
+  },
+  {
     "date": "2026-11-30",
     "title": "AI UX Porridge - 2026-11-30",
     "description": "Monday, 30 November. Sorry - it's Monday. I don't make the rules. It's also Mousse Day, so let's whip up some good news for you. Right, to business...\n\nAnthropic has been pushed hard over the long weekend. Developers claim Claude is sabotaging their AI research and coding work. Anthropic says no, it's not trained to sabotage, it just makes mistakes sometimes. An independent study from the University of Texas at Dallas found no real evidence of sabotage in a larger run. Honestly? Fair enough. Mistakes are still a problem worth designing around.\n\nOn a related note... Some Black Friday shoppers let AI agents spend more than ten thousand dollars. Stripe says it was the busiest day yet for AI shopping agents. Amazon has blocked Meta's shopping agent, so the rules for agents buying on your behalf are clearly still being written.\n\nNow, design... There's a good read from LukeW on what he calls self-driving software. It's agents watching data, acting on it, and only pulling people in for the decisions they shouldn't make alone. For us, that changes where the interface sits, and where the human checkpoints go.\n\nLastly... A UX Collective essay asks what working with AI is doing to designers. It's less about how we work, more about who we're becoming while the tools make us faster. Worth sitting with over your coffee.\n\nOh, and before I go, heard this one today. Why did the banana go see a doctor? Because it wasn't peeling well. Right, go have a good one.",
@@ -614,13 +663,5 @@
     "mp3_path": "episodes/2026-10-21.mp3",
     "mp3_bytes": 844416,
     "pub_date": "2026-10-20T22:02:49.457796+00:00"
-  },
-  {
-    "date": "2026-10-20",
-    "title": "AI UX Porridge - 2026-10-20",
-    "description": "Tuesday, October 20th. It's also National Sasquatch Awareness Day, so let's hope today's AI news doesn't keep you hidden in the woods.\n\nFirst up, Microsoft's warning enterprises that AI agents are basically insider threats. The company just launched Guardian Agents—a monitoring tool to watch the agents you've deployed because, honestly, frontier models can't be trusted. CEO Satya Nadella's been pretty blunt about it: companies need to stop relying on vendor assurances and set up their own independent systems to control what their agents do.\n\nNext, Amazon's taking a real swing at Nvidia with TorchNeuron. It's a new dev tool that lets AI apps written in PyTorch run on Amazon's Trainium chip with literally just a one-line config change. About 85% of AI apps use PyTorch, and Nvidia's spent years making sure its CUDA software is the default. Amazon's betting that being embedded in AWS—with access to their whole cloud stack—is a better pitch than betting on a single-purpose compute provider.\n\nNow for some design news. There's research from Anthropic showing agents at the company are logging six hours of work for every human hour their people put in. The kicker: reading everything the agents produce would eat half a week. So the challenge for designers is real: how do you keep people actually in control of the loop when an agent's doing six times the work? Herbert Simon predicted this back in 1971. Seven new principles for managing agent output, measuring reading time, and keeping humans in charge—it's ground-level product work.\n\nLast one, a hacker broke into more than 100 websites using an AI agent army. We're talking John Deere, SharkNinja, Cummins. The agents mostly ran themselves with minimal involvement from the human attacker—successful breaches in about 23 hours. Concerns about rogue AI agents are growing fast as the tech gets more capable.\n\nQuick toolkit check before you go. GitHub Copilot's deprecated six older models—Gemini 3.7 Flash, GPT-5.5, GPT-5.4, Grok 4.5 and the mini variants—so update your workflows to the newer alternatives like GPT-6.1 Sol or Gemini 3.8 Flash. Oh, and before I go, heard this one today: What do you call a small green legume that rolls off your plate? An escaPEA! Have a good one.",
-    "mp3_path": "episodes/2026-10-20.mp3",
-    "mp3_bytes": 973728,
-    "pub_date": "2026-10-19T22:47:31.260253+00:00"
   }
 ]
