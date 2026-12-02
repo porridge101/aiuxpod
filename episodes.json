@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-03",
+    "title": "AI UX Porridge - 2026-12-03",
+    "description": "Thursday, 3 December 2026. It's also National Green Bean Casserole Day, so let's hope today's news doesn't leave you in a bit of a pickle. Right, to business...\n\nMotional is launching a fully driverless robotaxi in Las Vegas, through Uber. Here's the bit that matters for us. They're not building a special app or a waitlist. You open Uber, and if their car can serve your trip, it just shows up. That's a big design call, and it's the kind of invisible-by-default experience we spend a lot of time trying to get right.\n\nOn a related note... Anthropic and AWS are bringing Claude on-premises for the first time. Enterprises can run it in their own data centres, and Nitro v7 keeps prompts and outputs away from both Amazon and Anthropic. For anyone designing for regulated clients, that's a real shift in what's possible.\n\nNow, design... Ora raised 75 million dollars to help websites work better for AI agents. Their claim is that agents on human-built sites can use 45 times as many tokens as on sites built for agents. Look, that's a vendor number, so take it with a grain of salt. But it's a fair question for us. Should some flows have a machine-readable path alongside the visual one?\n\nLastly... Google's Search roadmap, reported by Business Insider, talks about turning Search into a personal knowledge agent that takes action for you. For product folks, that's a shift from showing results to doing the task. Expect more products to follow that pattern.\n\nThat's the lot for today.\n\nQuick toolkit check before you go. Nothing in your tool list has a user-facing change worth flagging today, so let's move on. Oh, and before I go, heard this one today. Did you hear the news? FedEx and UPS are merging. They're going to go by the name Fed-Up from now on. That's me - back tomorrow.",
+    "mp3_path": "episodes/2026-12-03.mp3",
+    "mp3_bytes": 831744,
+    "pub_date": "2026-12-02T14:38:55.265504+00:00",
+    "stories": [
+      {
+        "headline": "Motional goes driverless in Las Vegas",
+        "source": "TechCrunch AI",
+        "topic": "tech",
+        "link": "https://techcrunch.com/2026/12/02/uber-speeds-up-robotaxi-push-as-motional-goes-driverless-in-las-vegas/"
+      },
+      {
+        "headline": "Claude comes on-premises through AWS",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/"
+      },
+      {
+        "headline": "Ora raises $75M to make the web agent-ready",
+        "source": "TechCrunch AI",
+        "topic": "design",
+        "link": "https://techcrunch.com/2026/12/02/sequoia-index-and-bessemer-back-oras-75m-bet-to-make-the-web-ready-for-ai-agents/"
+      },
+      {
+        "headline": "Google plans Search as a personal knowledge agent",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/tech/1048395/google-ai-search-roadmap-report"
+      }
+    ],
+    "toolkit": [],
+    "joke": "Did you hear the news? FedEx and UPS are merging. They're going to go by the name Fed-Up from now on.",
+    "national_day": "National Green Bean Casserole Day",
+    "voice": "en-IN-PrabhatNeural"
+  },
+  {
     "date": "2026-12-02",
     "title": "AI UX Porridge - 2026-12-02",
     "description": "Wednesday, the second of December. It's also National Mutt Day, so I'll try not to get too ruff with the puns this morning. Let's get into it.\n\nRight, to business... Ars Technica's cooled-down take on Anthropic's encryption scare. Rumours said an Anthropic model had broken 2048-bit RSA, and the panic was big. The actual papers flag a theoretical attack on post-quantum lattice crypto, but only at key sizes far beyond today's systems. Important, just not for the reasons the headlines gave.\n\nOn a related note... Amazon released Ergo, an open-weight coding and agent model. Amazon says it ranks first or second among open-weight models on its benchmarks. Closed models from Anthropic and OpenAI still lead in its real-world tests. Worth a look if you care about self-hosting. Honestly? Fair enough, the numbers look good, but I'd want to try it myself first.\n\nNow, design... Figma's Australian research is a good reality check. Fifty-nine percent of business leaders say fixing AI output is now one of the most time-consuming parts of their job. Professionals spend a third of their working time creating or reviewing AI material. So the bottleneck isn't generating screens anymore. It's judgement, and that's our job.\n\nLastly... there's a fun one on how AI models draw \"native\" apps. A UX Collective study asked six models for the same apps. They mostly drew Android as it was in 2021, and the iPhone before iOS 26. Naming the platform helps, but the sentence about conventions mostly pulls back old defaults. So if you're prompting for mockups, check the platform look yourself.\n\nQuick toolkit check before you go. GitHub's rebuilt command palette is now generally available, and it's worth a look if you live in GitHub. Oh, and before I go, heard this one today. Did you hear about the runner who was criticized? He just took it in stride. That's your porridge for today - see you tomorrow.",
@@ -685,13 +723,5 @@
     "mp3_path": "episodes/2026-10-23.mp3",
     "mp3_bytes": 774720,
     "pub_date": "2026-10-22T22:06:52.498436+00:00"
-  },
-  {
-    "date": "2026-10-22",
-    "title": "AI UX Porridge - 2026-10-22",
-    "description": "Thursday, October 22nd. It's International Caps Lock Day today — which means you can yell about tech news for once and nobody can complain about your etiquette.\n\nFirst up, Meta's AI shopping agent Muse hit 10 million users this week, and they're already making serious money. A quarter of the people who actually use it for shopping are dropping over $200 per transaction. Zuckerberg says Muse's hit product-market fit and they're now focused on scaling it — which also means Meta's projecting it'll eventually bring in more revenue per user than their entire family of apps. That's Facebook, Instagram, WhatsApp, Messenger combined. It's a big bet on agentic commerce.\n\nMeanwhile, Walmart's going all-in on AI agents too, but in the opposite direction from Amazon. While Amazon's blocking AI shoppers, Walmart launched an Agent Gateway so approved agents can buy stuff on their site without users sharing personal shopping history. You get to set spending limits, review purchases, and turn the agent off anytime. It's a calculated play — they're betting on a future where agents do the shopping and they want to own that relationship.\n\nNow for some design news. Apple Music just dropped a rebrand that's literally built from sound. They used a transducer to vibrate mineral oil, filmed how it rippled at different frequencies, and turned those ripples into their new visual language and sonic logo. It's months of practical effects work — the kind of handmade approach Apple's known for. Fred again.. helped produce the sound design, and the whole thing rolls out this week across their content and events.\n\nLast one: Live Nation's building its own concert venues now, not just promoting shows in other people's spaces. They've got 713 Music Hall in Houston, a Hong Kong venue called Tides, and they're actively designing new concert experiences. For a company that owns ticketing and promotion, owning the venues too means they capture way more of the ticket revenue. It's vertical integration at scale.\n\nQuick toolkit check before you go. Claude's fixed a couple of session bugs — the claude-p command was throwing \"not logged in\" errors in cloud sessions, and there was an API issue when you had heaps of MCP tools connected. Both sorted now. Oh, and before I go, heard this one today: Did you hear about the farmers wanting a government bailout? They want money for nothing and their chickens for free. Guess those farmers are in dire straits. Catch you tomorrow.",
-    "mp3_path": "episodes/2026-10-22.mp3",
-    "mp3_bytes": 775728,
-    "pub_date": "2026-10-21T22:05:00.412477+00:00"
   }
 ]
