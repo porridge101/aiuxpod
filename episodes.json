@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-04",
+    "title": "AI UX Porridge - 2026-12-04",
+    "description": "Friday, 4 December. Happy Friday, you've basically made it. It's also Candle Day, so let's hope today's news doesn't leave you in the dark. Right, let's get into it.\n\nBiggest story first. The NSA says AI models are now solving the kind of maths that protects our data, and a big group of tech companies is backing a fast move to post-quantum encryption. Most people aren't in immediate danger, but the timeline just got shorter. Cloudflare has pulled its full rollout forward to 2027.\n\nElsewhere, Mistral has built Crashtral, a physics model that works out how a car deforms in a frontal crash in seconds. Engineers normally wait hours for those simulations. It won't replace official testing, but it lets teams try more design variants earlier.\n\nFor the designers, Figma has published a useful piece on design system drift. When an agent generates code from a component with hardcoded colours, it looks right but quietly loses the link to your tokens. Their advice is to keep the bindings intact. Worth a read before you hand anything off.\n\nTo wrap up the news, a UX Collective piece says people use AI ten times as much as they did, yet trust it less. The fear now is who answers when it's wrong. That's a question every agentic feature has to answer in the interface.\n\nQuick toolkit check before you go. Clarity's MCP server now lets you ask your AI assistant which AI answers cite your pages and which bots are crawling them. Now, before I go, heard this one today. Did you hear about the cheese who saved the world? It was Legend-dairy! Enjoy the weekend, I'll see you Monday.",
+    "mp3_path": "episodes/2026-12-04.mp3",
+    "mp3_bytes": 610848,
+    "pub_date": "2026-12-03T16:51:27.515804+00:00",
+    "stories": [
+      {
+        "headline": "Big tech backs a fast move to post-quantum encryption",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1049263/cisa-anthropic-openai-cryptographic-security-statement"
+      },
+      {
+        "headline": "Mistral's Crashtral models car crashes in seconds",
+        "source": "The Decoder",
+        "topic": "ai",
+        "link": "https://the-decoder.com/mistral-ai-applies-language-model-architecture-to-vehicle-crash-physics/"
+      },
+      {
+        "headline": "Stopping design system drift with agents",
+        "source": "Figma Blog",
+        "topic": "design",
+        "link": "https://www.figma.com/blog/how-to-prevent-drift-in-your-design-system/"
+      },
+      {
+        "headline": "Trust in AI is down, but use is up",
+        "source": "UX Collective",
+        "topic": "design",
+        "link": "https://uxdesign.cc/we-trust-ai-now-we-just-want-someone-to-blame-when-its-wrong-862ee52597a8?source=rss----138adf9c44c---4"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Clarity",
+        "link": "https://clarity.microsoft.com/blog/ai-visibility-clarity-mcp-server/"
+      }
+    ],
+    "joke": "Did you hear about the cheese who saved the world? It was Legend-dairy!",
+    "national_day": "Candle Day",
+    "voice": "en-CA-ClaraNeural"
+  },
+  {
     "date": "2026-12-03",
     "title": "AI UX Porridge - 2026-12-03",
     "description": "Thursday, 3 December 2026. It's also National Green Bean Casserole Day, so let's hope today's news doesn't leave you in a bit of a pickle. Right, to business...\n\nMotional is launching a fully driverless robotaxi in Las Vegas, through Uber. Here's the bit that matters for us. They're not building a special app or a waitlist. You open Uber, and if their car can serve your trip, it just shows up. That's a big design call, and it's the kind of invisible-by-default experience we spend a lot of time trying to get right.\n\nOn a related note... Anthropic and AWS are bringing Claude on-premises for the first time. Enterprises can run it in their own data centres, and Nitro v7 keeps prompts and outputs away from both Amazon and Anthropic. For anyone designing for regulated clients, that's a real shift in what's possible.\n\nNow, design... Ora raised 75 million dollars to help websites work better for AI agents. Their claim is that agents on human-built sites can use 45 times as many tokens as on sites built for agents. Look, that's a vendor number, so take it with a grain of salt. But it's a fair question for us. Should some flows have a machine-readable path alongside the visual one?\n\nLastly... Google's Search roadmap, reported by Business Insider, talks about turning Search into a personal knowledge agent that takes action for you. For product folks, that's a shift from showing results to doing the task. Expect more products to follow that pattern.\n\nThat's the lot for today.\n\nQuick toolkit check before you go. Nothing in your tool list has a user-facing change worth flagging today, so let's move on. Oh, and before I go, heard this one today. Did you hear the news? FedEx and UPS are merging. They're going to go by the name Fed-Up from now on. That's me - back tomorrow.",
@@ -715,13 +758,5 @@
     "mp3_path": "episodes/2026-10-26.mp3",
     "mp3_bytes": 812160,
     "pub_date": "2026-10-25T21:22:16.265619+00:00"
-  },
-  {
-    "date": "2026-10-23",
-    "title": "AI UX Porridge - 2026-10-23",
-    "description": "Friday, 23 October. Happy Friday, you've basically made it. It's also National Mole Day, so let's hope today's news doesn't leave you feeling like you need a tunnel to escape from.\n\nFirst up, 1Password just dropped a clever bit of security kit called 1Password for Agents. Here's the thing: as AI agents start logging into your accounts and doing stuff on your behalf, passwords become a real liability. So instead of handing over your credentials, the agent makes a request, 1Password verifies it, sends you an alert to approve, and then autofills the login for the agent. You stay in control the whole time, and your password never leaves the vault.\n\nNext one's about design getting smarter. Canva released its first image generation model, Canva Craft, and it's got a two-stage approach that actually plans a design before it renders it. That means better spatial relationships, legible text, and you can edit specific parts without messing up the rest. They trained it on millions of their actual design templates, not just photos, so it understands layout and hierarchy in ways generic models don't.\n\nNow for the speed race. OpenAI made its Decisions API available to everyone. This is the fast, cheap model that replaced their bigger LLM for simple yes-or-no calls and classifications. We're talking 100 to 180 milliseconds instead of seconds. Box and Datadog are already using it to process way more requests without burning budget.\n\nLast one's a bit darker. Chinese state hackers broke into ConnectWise's cloud backup system and used AI agents to rapidly hack into about 2,250 organizations at nearly 3,000 login attempts per minute. The speed gave defenders basically no time to notice. It's a grim reminder that AI agents cut both ways—attackers can automate at scale now too.\n\nQuick toolkit check before you go. Figma's added new controls for Enterprise admins to manage AI credit usage across teams. GitHub Copilot rolled out a global default policy for new features, so your org settings will auto-apply to features you haven't configured yet. Oh, and before I go, heard this one today: Went to the doctor with a suspicious looking mole. He said they all look that way and I should have left him in the garden. Have a good one.",
-    "mp3_path": "episodes/2026-10-23.mp3",
-    "mp3_bytes": 774720,
-    "pub_date": "2026-10-22T22:06:52.498436+00:00"
   }
 ]
