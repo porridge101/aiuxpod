@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-07",
+    "title": "AI UX Porridge - 2026-12-07",
+    "description": "Monday, 7 December. Sorry, it's Monday. I don't make the rules. It's also National Cotton Candy Day, so let's hope today's news doesn't get too sticky.\n\nTop of the pile today... Anything, the vibe-coding startup, is shutting down its AI app builder. It's just over a year since it raised money at a hundred million dollar valuation. The editor closes on December 11, hosting ends January 4, and users have until March 4 to export their projects. They're pointing people to Replit. If you've got a prototype living on that platform, now's the time to check.\n\nNext up... Apple might build an App Store for AI agents. Bloomberg's Mark Gurman says Apple could bundle an app with its own agent that Siri can plug into. He also called the company's approach a legacy approach to software. Worth watching, because it's another platform deciding how agents and apps should meet.\n\nSwitching to design... Nielsen Norman Group has a fresh Design Systems 101 piece. The argument is simple. When anyone can generate a new screen in minutes, inconsistencies multiply just as fast. A design system keeps that growing pile of work coherent, whether a person or an AI tool made it. Handy if you're trying to explain the value to your team.\n\nLast but not least... hang on... quick sip of tea... right, where was I. A Substack-style essay on Sidebar asks whether designers will get access to the code repository. The writer's point is that agents now write code faster than ever, so designers need to get closer to the source of truth. Not to ship it, but to shape what ships. Worth a read with your coffee.\n\nAlso, Amazon has put AI-enabled children's toys through a new pre-approval process before they can be sold. For anyone designing AI products that talk to kids, the bar just went up.\n\nQuick toolkit check before you go. Nothing from your tool list really changed this time, so we'll skip that. Oh, and before I go, heard this one today. Why did the miner get fired from his job? He took it for granite. Right, go have a good one.",
+    "mp3_path": "episodes/2026-12-07.mp3",
+    "mp3_bytes": 695376,
+    "pub_date": "2026-12-06T22:03:47.408059+00:00",
+    "stories": [
+      {
+        "headline": "Anything shuts down its AI app builder",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/"
+      },
+      {
+        "headline": "Apple could build an App Store for AI agents",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store"
+      },
+      {
+        "headline": "Design Systems 101",
+        "source": "Nielsen Norman Group",
+        "topic": "design",
+        "link": "https://www.nngroup.com/articles/design-systems-101/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+      },
+      {
+        "headline": "Will designers get access to the code repository?",
+        "source": "Sidebar.io",
+        "topic": "design",
+        "link": "https://elchdl.com/notes/essays/designers-in-the-repo/"
+      }
+    ],
+    "toolkit": [],
+    "joke": "Why did the miner get fired from his job? He took it for granite.",
+    "national_day": "National Cotton Candy Day",
+    "voice": "en-AU-WilliamMultilingualNeural"
+  },
+  {
     "date": "2026-12-04",
     "title": "AI UX Porridge - 2026-12-04",
     "description": "Friday, 4 December. Happy Friday, you've basically made it. It's also Candle Day, so let's hope today's news doesn't leave you in the dark. Right, let's get into it.\n\nBiggest story first. The NSA says AI models are now solving the kind of maths that protects our data, and a big group of tech companies is backing a fast move to post-quantum encryption. Most people aren't in immediate danger, but the timeline just got shorter. Cloudflare has pulled its full rollout forward to 2027.\n\nElsewhere, Mistral has built Crashtral, a physics model that works out how a car deforms in a frontal crash in seconds. Engineers normally wait hours for those simulations. It won't replace official testing, but it lets teams try more design variants earlier.\n\nFor the designers, Figma has published a useful piece on design system drift. When an agent generates code from a component with hardcoded colours, it looks right but quietly loses the link to your tokens. Their advice is to keep the bindings intact. Worth a read before you hand anything off.\n\nTo wrap up the news, a UX Collective piece says people use AI ten times as much as they did, yet trust it less. The fear now is who answers when it's wrong. That's a question every agentic feature has to answer in the interface.\n\nQuick toolkit check before you go. Clarity's MCP server now lets you ask your AI assistant which AI answers cite your pages and which bots are crawling them. Now, before I go, heard this one today. Did you hear about the cheese who saved the world? It was Legend-dairy! Enjoy the weekend, I'll see you Monday.",
@@ -750,13 +788,5 @@
     "mp3_path": "episodes/2026-10-27.mp3",
     "mp3_bytes": 1162080,
     "pub_date": "2026-10-26T23:01:24.106562+00:00"
-  },
-  {
-    "date": "2026-10-26",
-    "title": "AI UX Porridge - 2026-10-26",
-    "description": "It's Monday, 26 October. Sorry—it's Monday. I don't make the rules. Also, it's National Pumpkin Day, so let's hope today's AI news doesn't leave you feeling hollow inside.\n\nFirst up, an economist at Apollo Global Management has crunched the numbers and found that AI hasn't actually done much for the bottom line at most big companies. He looked at the S&P 500 minus the usual tech suspects—Google, Amazon, Meta, Microsoft, and the rest—and found profit margins and revenue per worker are basically flat. The take? AI's a great calculator, but business runs on judgment, trust, and culture. Things a model can't really understand.\n\nNext, there's some movement on whether one AI agent actually beats having a bunch of smaller ones. Anthropic's been testing this across real customer deployments and found that newer models can handle complexity directly. A single agent that loads context as needed often outperforms multi-agent setups in quality, latency, and cost. One company had twelve specialized sub-agents; consolidating them improved everything.\n\nNow for some design news. The problem with AI in product right now is that everyone's shipping the same feature. You've seen it—a sparkle icon, a chat panel on the right, three suggested prompts you didn't ask for. Same design in notes apps, spreadsheets, design tools, email clients. The reason? Model vendors sell the same capability through the same API with the same demo, so everything looks identical.\n\nFinally, a look at where conversational AI actually makes sense for professional users. The thing is, most B2B products now have a chat box, but nobody's really asking who it's for. For expert users—a claims adjuster, a lawyer who's read thousands of contracts, a supply planner—conversation might actually slow them down. They know their software cold. Sometimes the old way is faster.\n\nQuick toolkit check before you go. Anthropic's released a free vulnerability scanner called OSS Scanner for open-source projects—runs their strongest models against your codebase and reports findings straight to maintainers. Oh, and before I go, heard this one today: what did the sushi say to the Bee? Wasbi! Cheers.",
-    "mp3_path": "episodes/2026-10-26.mp3",
-    "mp3_bytes": 812160,
-    "pub_date": "2026-10-25T21:22:16.265619+00:00"
   }
 ]
