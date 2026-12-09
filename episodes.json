@@ -1,5 +1,43 @@
 [
   {
+    "date": "2026-12-09",
+    "title": "AI UX Porridge - 2026-12-09",
+    "description": "Wednesday, 9 December 2026. It's also National Pastry Day, so let's hope today's news doesn't leave you feeling a bit flat. Sorry, I'll see myself out.\n\nFirst up... Microsoft is calling for hard legal limits on the most dangerous AI. Brad Smith says humanity has lost control, collectively, and wants binding rules and government evaluations for frontier models. The interesting bit for us is that the labs should bear the cost of safety, so the rest of us can use the tools without the tax of defending against them.\n\nNext one... Anthropic has banned Claude from researching ways to break widely used encryption. It follows warnings from the NSA and a weakness found in elliptic curve cryptography. Anthropic admits the filters might block some legitimate maths work too. So if you're doing anything crypto-adjacent, expect some friction.\n\nNow for some design news... Canva has replaced its AI assistant with a new agent called Cora. It works across the whole platform, from docs to websites to presentations, and it keeps the brand and templates consistent. Canva says it's more than 90 percent cheaper to run than the old assistant. Worth a look if your team lives in Canva.\n\nLast one for today... Google's Nano Banana 3 image model is rolling out in Gemini, Search and Workspace. You can tap an object to edit just that bit, set exact hex colours, and make backgrounds transparent. Google also hired Johnnie Manzari, who led the iPhone camera app at Apple, to lead the interface work. That's a good sign for where AI image tools are heading. Hang on, let me back up a second. I said Canva's Cora fully replaces its old assistant, and it does, so that's the one to remember.\n\nQuick toolkit check before you go. Google Analytics has Ask Advisor in beta, which lets you ask a year-end review question in plain English and then follow up on the why. Oh, and before I go, heard this one today. A Roman walks into a bar, raises two fingers and says to the bartender, \"Five beers, please.\" Right, go have a good one.",
+    "mp3_path": "episodes/2026-12-09.mp3",
+    "mp3_bytes": 748512,
+    "pub_date": "2026-12-09T00:57:41.237808+00:00",
+    "stories": [
+      {
+        "headline": "Microsoft wants hard AI limits",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/"
+      },
+      {
+        "headline": "Anthropic bans encryption cracking",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      },
+      {
+        "headline": "Canva's Cora agent",
+        "source": "The Verge AI",
+        "topic": "design",
+        "link": "https://www.theverge.com/tech/1052003/canva-cora-ai-agent-launch"
+      },
+      {
+        "headline": "Nano Banana 3 goes pro",
+        "source": "The Decoder",
+        "topic": "design",
+        "link": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/"
+      }
+    ],
+    "toolkit": [],
+    "joke": "A Roman walks into a bar, raises two fingers and says to the bartender, \"Five beers, please.\"",
+    "national_day": "National Pastry Day",
+    "voice": "en-GB-RyanNeural"
+  },
+  {
     "date": "2026-12-08",
     "title": "AI UX Porridge - 2026-12-08",
     "description": "Tuesday, the 8th of December. No Monday grumbles today, so let's get into it. It's also National Brownie Day, so let's hope today's news doesn't leave you feeling a bit crumby.\n\nRight, to business... Nvidia's secret deal with Beijing is back in the spotlight. The agreement reportedly helped Chinese AI labs, including DeepSeek, get hold of networking tech they'd otherwise have struggled with. Now it's drawing scrutiny over possible export-control violations. Chip deals shape which models get built, and where.\n\nOn a related note... Tidal says it's removing an estimated 29 million AI-generated songs starting tomorrow. Spammers were uploading fake albums under famous artists' names, and the platform says 96 percent of those tracks get almost no streams. Honestly? Fair enough. It's a clear example of a platform deciding what its catalogue stands for.\n\nNow, design... Two pieces caught my eye. A Medium piece argues that the empty chat box is bad AI UX, and that prompt engineering makes a poor primary interface. Hang on... quick sip of tea... right, where was I. Worth a read if you're designing anything with a chat input.\n\nLastly... Nvidia, Microsoft, OpenAI and Notion are backing a push to make AI agents share skills, plugins and instructions across platforms. They're building on existing standards like MCP, and making new ones where needed. For anyone designing agent experiences, that's one to watch.\n\nQuick toolkit check before you go. Claude's latest update adds a prompt when a conversation would continue on a different account, and brings Remote Control and background tasks into Code Mode. Oh, and before I go, heard this one today: What do you call a nervous javelin thrower? Shakespeare. That's your porridge for today - see you tomorrow.",
@@ -815,13 +853,5 @@
     "mp3_path": "episodes/2026-10-29.mp3",
     "mp3_bytes": 972432,
     "pub_date": "2026-10-28T22:57:52.367655+00:00"
-  },
-  {
-    "date": "2026-10-28",
-    "title": "AI UX Porridge - 2026-10-28",
-    "description": "Wednesday, October 28th. It's also International Animation Day, so let's hope today's AI news doesn't get too static on you.\n\nFirst up, Bank of America's sent out an email to customers with a pretty blunt reminder: don't share your banking password with your AI assistant. Look, people are increasingly handing their login credentials to personal AI agents, and the bank's understandably concerned. If an AI messes up your finances without permission, or if there's a security flaw that leaks your credentials, you're the one liable. Most bank agreements make that crystal clear—if you give someone access, you're responsible for what they do with it.\n\nNext one, Google DeepMind's released Genie 4, their newest world model. It generates photorealistic, interactive environments in real time, and for the first time, it's adding audio—ambient sounds, music, dialogue. Users can change the scene mid-simulation just by typing prompts. The model's now keeping environments consistent for up to two minutes, double what Genie 3 managed, and Gemini's running in the background to steer the simulation so it stays coherent. It's research preview only for now, heading to Google AI Ultra subscribers.\n\nNow for some design news. A US government proposal wants self-driving cars to glow cyan—a standardized blue-green light to show when a vehicle's being driven by a robot instead of a human. NHTSA picked cyan because it's not used for anything else and has industry backing. The color's different enough from the blue lights police and towing services use, so there's no confusion. It's open for public comment for 30 days.\n\nLast one for today. A survey of 521 UX professionals found something pretty sobering: the time AI saves designers usually just vanishes. Teams get faster at generating concepts, but that speed doesn't translate to better products or more confident outcomes. Atlassian's research found product managers gain nearly two hours a day with AI, yet most still feel stuck in reactive mode, and 84% worry their products won't actually succeed. The speed increased. The confidence didn't.\n\nQuick toolkit check before you go. Figma's generative plugins and shaders now create versions automatically, so you can roll back to previous versions whenever you need. GitHub Copilot's added server-to-server authentication for GitHub Apps, meaning agents and automated services can now operate at scale without tying everything to individual user credentials. Oh, and before I go, heard this one today: where do bank robbers buy their getaway cars? At the flee market.",
-    "mp3_path": "episodes/2026-10-28.mp3",
-    "mp3_bytes": 1033056,
-    "pub_date": "2026-10-27T22:50:20.471763+00:00"
   }
 ]
