@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-10",
+    "title": "AI UX Porridge - 2026-12-10",
+    "description": "Thursday, 10 December 2026. It's also National Noodle Ring Day, so let's hope today's news doesn't leave you in a pickle.\n\nLet's start with... Figma's been talking about how teams actually make AI adoption stick. Their AI model design director, Emily Campbell, pushed back on the phrase \"driving AI adoption.\" Her point is that adoption shouldn't be the goal. The goal is better outcomes for users. Which, honestly, is a good reframe for any design team right now.\n\nAlso worth knowing... Google's rolling out its Gemini agent for work worldwide. It runs in the cloud, pulls from your Workspace, and can work inside Slack too. The new bit is \"Minis\", which are specialised agents you can tag in Google Chat or a Doc comment. Google says it's built for its new Gemini 4 Neon model, but it'll also run Claude models, with OpenAI models coming soon.\n\nDesign corner now... There's a good piece on UX Collective about \"temp love\". That's film's habit of falling for placeholder music. In design, we fall for the AI's first mockup. Once a rough version looks good, it's hard to let it go. Worth remembering when you're reviewing AI-generated screens with your team. And the new- actually, let me back up a second. The new Nano Banana 3 has a write-up on UX Planet aimed at product designers, which is worth a look.\n\nOne more before you go... OpenAI has new interventions in ChatGPT for conversations involving a risk of violence. Warnings, ending conversations, and pausing accounts. It's a tough topic, and it's a reminder that safety flows are now part of the product design work too.\n\nQuick toolkit check before you go. Copilot code review now lets you choose which comment severities it posts, so you can filter out the low-priority noise. Oh, and before I go, heard this one today. I used to work in a shoe recycling shop. It was sole destroying. Catch you tomorrow.",
+    "mp3_path": "episodes/2026-12-10.mp3",
+    "mp3_bytes": 806688,
+    "pub_date": "2026-12-10T05:14:50.694318+00:00",
+    "stories": [
+      {
+        "headline": "Google's Gemini agent goes global",
+        "source": "Simon Willison",
+        "topic": "ai",
+        "link": "https://simonwillison.net/2026/Dec/9/running-local-llms/"
+      },
+      {
+        "headline": "Leaders rethink AI adoption",
+        "source": "Figma Blog",
+        "topic": "design",
+        "link": "https://www.figma.com/blog/how-leaders-are-approaching-ai-adoption-that-endures/"
+      },
+      {
+        "headline": "Temp love in design",
+        "source": "UX Collective",
+        "topic": "design",
+        "link": "https://uxdesign.cc/temp-love-why-de-slopping-comes-too-late-20179c9fbcdc?source=rss----138adf9c44c---4"
+      },
+      {
+        "headline": "ChatGPT adds violence interventions",
+        "source": "OpenAI News",
+        "topic": "ai",
+        "link": "https://openai.com/index/violence-interventions-in-chatgpt"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-09-filter-comments-by-severity-in-copilot-code-review-ga/"
+      }
+    ],
+    "joke": "I used to work in a shoe recycling shop. It was sole destroying.",
+    "national_day": "National Noodle Ring Day",
+    "voice": "en-IE-EmilyNeural"
+  },
+  {
     "date": "2026-12-09",
     "title": "AI UX Porridge - 2026-12-09",
     "description": "Wednesday, 9 December 2026. It's also National Pastry Day, so let's hope today's news doesn't leave you feeling a bit flat. Sorry, I'll see myself out.\n\nFirst up... Microsoft is calling for hard legal limits on the most dangerous AI. Brad Smith says humanity has lost control, collectively, and wants binding rules and government evaluations for frontier models. The interesting bit for us is that the labs should bear the cost of safety, so the rest of us can use the tools without the tax of defending against them.\n\nNext one... Anthropic has banned Claude from researching ways to break widely used encryption. It follows warnings from the NSA and a weakness found in elliptic curve cryptography. Anthropic admits the filters might block some legitimate maths work too. So if you're doing anything crypto-adjacent, expect some friction.\n\nNow for some design news... Canva has replaced its AI assistant with a new agent called Cora. It works across the whole platform, from docs to websites to presentations, and it keeps the brand and templates consistent. Canva says it's more than 90 percent cheaper to run than the old assistant. Worth a look if your team lives in Canva.\n\nLast one for today... Google's Nano Banana 3 image model is rolling out in Gemini, Search and Workspace. You can tap an object to edit just that bit, set exact hex colours, and make backgrounds transparent. Google also hired Johnnie Manzari, who led the iPhone camera app at Apple, to lead the interface work. That's a good sign for where AI image tools are heading. Hang on, let me back up a second. I said Canva's Cora fully replaces its old assistant, and it does, so that's the one to remember.\n\nQuick toolkit check before you go. Google Analytics has Ask Advisor in beta, which lets you ask a year-end review question in plain English and then follow up on the why. Oh, and before I go, heard this one today. A Roman walks into a bar, raises two fingers and says to the bartender, \"Five beers, please.\" Right, go have a good one.",
@@ -845,13 +888,5 @@
     "mp3_path": "episodes/2026-10-30.mp3",
     "mp3_bytes": 721296,
     "pub_date": "2026-10-29T23:07:02.181657+00:00"
-  },
-  {
-    "date": "2026-10-29",
-    "title": "AI UX Porridge - 2026-10-29",
-    "description": "Thursday, 29 October. It's National Internet Day, so let's hope today's connectivity doesn't leave you disconnected from reality.\n\nFirst up, Microsoft just dropped some serious numbers on Azure. The cloud platform pulled in $33.2 billion last quarter—up 48% year-on-year—and this is the first time Microsoft's ever disclosed the actual dollar figure. That's not a typo: Azure's now bigger than Google Cloud, which came in at $30.7 billion in the same period. What's wild is Azure's growing nearly twice as fast as Google's despite Google Cloud doubling its revenue. Azure's basically become Microsoft's golden goose, accounting for over a third of the company's total quarterly revenue.\n\nNext, Google's betting hard on AI-powered search ads as traditional search advertising growth keeps slowing. Search ad revenue grew just 12% last quarter, down from 17% the quarter before. So Google's taking its AI overviews global and adding sponsored product listings directly into them. Early user testing's looking solid—click-through rates are matching organic results, and people actually find the ads relevant. The thing is, AI Mode queries are running three times longer than regular searches, so there's clearly more engagement happening.\n\nNow for some design news. Smaller design teams are ditching the management hierarchy—designers want leaders who actually do the work alongside them again. AI's shrinking teams but raising what each person's expected to produce, so the old \"big hat, no cattle\" leadership model's completely dead. It turns out Bill Russell wasn't just coaching basketball in the '60s; that player-coach model's making a comeback in design because tools now let one designer punch out the work a small team used to do. Awkward.\n\nLast one: people are hacking their smart TVs with AI. Developers are using Claude and other AI agents to completely redesign their TV home screens—turning them into sleek custom launchers, Catholic liturgical calendars, or cozy bookshelves. It's low-friction enough that non-experts can do it in under two hours. One guy redesigned his Amazon Fire TV in 90 minutes with nothing but AI prompts. The DIY smart TV movement's exploding because the stock software is just... not good.\n\nQuick toolkit check before you go. GitHub Copilot Fusion is now live—it intelligently routes between models instead of you picking one each time, balancing performance and cost at about half the typical API spend. Copilot Projects lets you track work across multiple repos and connected tools like Figma and Slack in one place. Oh, and before I go, heard this one today: I crossed cheetah and crab DNA. It went sideways really fast. Catch you tomorrow.",
-    "mp3_path": "episodes/2026-10-29.mp3",
-    "mp3_bytes": 972432,
-    "pub_date": "2026-10-28T22:57:52.367655+00:00"
   }
 ]
