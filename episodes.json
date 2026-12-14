@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-14",
+    "title": "AI UX Porridge - 2026-12-14",
+    "description": "Monday, 14 December. Sorry - it's Monday. I don't make the rules. It's also National Cat Herders Day, so let's hope your week doesn't feel like herding cats. Ha.\n\nBiggest story first... OpenAI says a single ChatGPT query uses a median 0.33 watt-hours, about fifteen seconds of TV, and a drop of water. But it only measures queries, not the data centres or the communities living next to them. Useful numbers, but they're missing the bigger picture.\n\nElsewhere... Tracebit found that old-school games like Tetris and Frogger can distract AI agents in a security test. Agents that got hooked spent a lot of time on the games. Completed objectives dropped by 21 percent. It's a quirky result, but a neat idea for slowing attackers down.\n\nFor the designers... Google's Nano Banana 3 is out, and the pitch is precision and control. Think editable layers, adaptive shadows and style consistency. Wired's reviewer says it's pretty damn good, but not perfect. And if you've been burned by AI images before, honestly? Fair enough.\n\nTo wrap up the news... Nielsen Norman Group has put out six core AI proficiencies for UX people. They start with picking tasks by how often you do them and how precise the result needs to be. Practical stuff, and a good place to start.\n\nOh, and one number to get right. That's fifteen - sorry, fifteen seconds of TV for a query, not twenty. That's the one to remember.\n\nQuick toolkit check before you go. Claude's latest release adds a macOS sandbox setting that lets commands clone repos inside your project. Handy if you're prototyping with Claude Code.\n\nOh, and before I go, heard this one today. What do you call an Argentinian with a rubber toe? Roberto.\n\nRight, go have a good one.",
+    "mp3_path": "episodes/2026-12-14.mp3",
+    "mp3_bytes": 789408,
+    "pub_date": "2026-12-14T05:18:53.702461+00:00",
+    "stories": [
+      {
+        "headline": "OpenAI's water and power numbers",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures"
+      },
+      {
+        "headline": "Video games distract AI attack agents",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/"
+      },
+      {
+        "headline": "Nano Banana 3 focuses on editing",
+        "source": "Wired AI",
+        "topic": "design",
+        "link": "https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/"
+      },
+      {
+        "headline": "Six core AI proficiencies for UX work",
+        "source": "Nielsen Norman Group",
+        "topic": "design",
+        "link": "https://www.nngroup.com/articles/ai-ux-getting-started/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Claude",
+        "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.346"
+      }
+    ],
+    "joke": "Q: What do you call an Argentinian with a rubber toe? A: Roberto.",
+    "national_day": "National Cat Herders Day",
+    "voice": "en-NZ-MollyNeural"
+  },
+  {
     "date": "2026-12-11",
     "title": "AI UX Porridge - 2026-12-11",
     "description": "Friday, 11 December. Happy Friday, you've basically made it. It's also National App Day, so let's hope today's news doesn't leave you feeling a bit app-athetic. Let's start with... Anthropic has pulled the waitlist off Claude Duet. It's a work agent that monitors your email, calendar and chats, and starts tasks on its own. It's now in more than 150 countries, but not yet the UK or the EU. Agents that start tasks without being asked... that's going to change how we design products.\n\nAlso worth knowing... Gemini in Chrome can now apply saved skills on its own. Skills are reusable instructions you save once. Say you've saved a style guide, and Gemini checks your drafts against it without you asking. It's Gemini moving from chatbot toward a real-time assistant.\n\nDesign corner now... Apple's HomeView smart display can now chat with ChatGPT, Gemini and Claude. Third-party voice apps show up automatically if they're on your iPhone. A smart display is a small screen, so voice-first design is a real problem to think about.\n\nOne more before you go... Design Systems 101 has a practical look at keeping component libraries in sync, and it's worth a read. Oh, and Nvidia's stock has given back the whole Jensen Huang bump, closing just 4 cents above where it sat before he came back as CEO.\n\nQuick toolkit check before you go. GitHub Copilot's programmatic tool calling is in public preview, so it can chain multi-step tasks in one go and cut down on back-and-forth. Oh, and before I go, heard this one today. What do you call a fish wearing a bowtie? Sofishticated. Enjoy the weekend, I'll see you Monday.",
@@ -915,13 +958,5 @@
     "mp3_path": "episodes/2026-11-03.mp3",
     "mp3_bytes": 839952,
     "pub_date": "2026-11-03T01:27:17.367631+00:00"
-  },
-  {
-    "date": "2026-11-02",
-    "title": "AI UX Porridge - 2026-11-02",
-    "description": "It's Monday, 2 November. Sorry—it's Monday. I don't make the rules. It's also International Doge Day, so let's hope today's AI news doesn't leave you feeling barking mad.\n\nFirst up, OpenAI's rebranding its data centers as \"AI compute campuses.\" Yeah, really. The company's chief global affairs officer reckons this is part of a bigger push after the midterms to shape how people think about AI. They're also talking about \"speed limits\" for AI development and getting communities to demand better benefits from these projects. Which, honestly, was overdue.\n\nNext one's a bit grim. Hikers in California have been using Google's Gemini chatbot to plan trips and ending up stranded. Three 20-year-olds summited Mount Shasta at 7:30 PM because they relied on AI advice instead of actually turning back. A National Park superintendent says they've seen a marked uptick in visitors using chatbots for travel planning—and it's not going well. The Forest Service is basically saying people need to use their brains again, not just trust the algorithm.\n\nNow for some design news. Adobe's built an AI agent called EditAgent that works more like a professional in Photoshop. Instead of retrying the same task over and over, it pairs a general-purpose editor with specialized tools and compares results using actual data instead of guessing. In tests, regular AI editors failed 42 percent of the time; adding specialized tools fixed about two-thirds of those failures. It needs ten times the compute, but it actually works.\n\nLast one—UX Collective's piece on designing AI cost controls is solid. The problem's simple: people don't know what stuff costs until the bill arrives. A quick edit and a long-running agent look identical in the interface but cost completely differently. The article breaks down how to choose what unit users see, and when to show them the price—before they run it, during, or after. Worth a read if you're shipping anything with AI.\n\nQuick toolkit check before you go. No major toolkit updates today. Oh, and before I go, heard this one today: I have an immense phobia for German sausages. I can't help but fear the wurst. Catch you tomorrow.",
-    "mp3_path": "episodes/2026-11-02.mp3",
-    "mp3_bytes": 720144,
-    "pub_date": "2026-11-01T22:35:05.420492+00:00"
   }
 ]
