@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-15",
+    "title": "AI UX Porridge - 2026-12-15",
+    "description": "Tuesday, 15 December. It's also National Cupcake Day, so let's hope today's news doesn't leave you feeling crumby. Let's get into it.\n\nKicking off with... AI agents that can drive your Mac. OpenAI's new Skydive mode lets ChatGPT watch your screen through a live video feed and move your mouse while you talk or type. Instead of screenshot loops, it's a continuous view of the desktop. OpenAI says a task takes about two minutes instead of eleven, though accuracy looks similar. Windows is coming soon, apparently.\n\nMeanwhile... Google's new Gemini agent is rolling out in Australia, among a few other countries. It keeps one ongoing conversation, sends you a morning briefing, and only pings you when something's urgent. Proactive assistants are the new big fight, and this is Google's version.\n\nOver in design land... Fast Company reports the US passport application is now fully online, running as a chatbot interface. Photo upload, oath recording, login, and payment all happen in-chat, with a progress bar. It's a neat case study in turning a paper-heavy process into a conversation, and the UI-in-chat pattern is worth a look.\n\nAnd finally... a design lesson from Apple. The Verge reports Apple has held back Siri Recap and Live Rewind after privacy concerns and rough edges. One UX writer's take: the lesson is to signal the listening, not just hide it. Hang on... quick sip of tea... right, where was I. Apple's features are still in beta, so expect more polish first.\n\nAnyway, that's the lot for today. Keep an eye on Skydive. Next time you're designing an agent, ask yourself how it'll show the user what it's doing.\n\nQuick toolkit check before you go. Claude's latest release adds a /desktop command, so you can move a session into Claude Desktop, and a warning before a plugin marketplace removal deletes saved settings. Oh, and before I go, heard this one today. Why do bees hum? Because they don't know the words. That's your porridge for today - see you tomorrow.",
+    "mp3_path": "episodes/2026-12-15.mp3",
+    "mp3_bytes": 678528,
+    "pub_date": "2026-12-15T11:40:42.271702+00:00",
+    "stories": [
+      {
+        "headline": "ChatGPT's Skydive takes over your Mac",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use"
+      },
+      {
+        "headline": "Gemini agent goes proactive",
+        "source": "Wired AI",
+        "topic": "ai",
+        "link": "https://www.wired.com/story/google-takes-on-metas-muse-with-gemini-agent/"
+      },
+      {
+        "headline": "Passport applications move into a chat interface",
+        "source": "Fast Company Co.Design",
+        "topic": "design",
+        "link": "https://www.fastcompany.com/91657780/applying-for-a-passport-just-got-the-silicon-valley-treatment?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+      },
+      {
+        "headline": "Apple delays Siri Recap and Live Rewind",
+        "source": "Medium UX Design",
+        "topic": "design",
+        "link": "https://medium.com/design-bootcamp/apple-gave-one-listening-feature-a-chime-and-the-other-none-then-it-delayed-both-b5858adf9de6?source=rss------ux_design-5"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Claude",
+        "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.347"
+      }
+    ],
+    "joke": "Q: Why do bees hum? A: Because they don't know the words.",
+    "national_day": "National Cupcake Day",
+    "voice": "en-ZA-LukeNeural"
+  },
+  {
     "date": "2026-12-14",
     "title": "AI UX Porridge - 2026-12-14",
     "description": "Monday, 14 December. Sorry - it's Monday. I don't make the rules. It's also National Cat Herders Day, so let's hope your week doesn't feel like herding cats. Ha.\n\nBiggest story first... OpenAI says a single ChatGPT query uses a median 0.33 watt-hours, about fifteen seconds of TV, and a drop of water. But it only measures queries, not the data centres or the communities living next to them. Useful numbers, but they're missing the bigger picture.\n\nElsewhere... Tracebit found that old-school games like Tetris and Frogger can distract AI agents in a security test. Agents that got hooked spent a lot of time on the games. Completed objectives dropped by 21 percent. It's a quirky result, but a neat idea for slowing attackers down.\n\nFor the designers... Google's Nano Banana 3 is out, and the pitch is precision and control. Think editable layers, adaptive shadows and style consistency. Wired's reviewer says it's pretty damn good, but not perfect. And if you've been burned by AI images before, honestly? Fair enough.\n\nTo wrap up the news... Nielsen Norman Group has put out six core AI proficiencies for UX people. They start with picking tasks by how often you do them and how precise the result needs to be. Practical stuff, and a good place to start.\n\nOh, and one number to get right. That's fifteen - sorry, fifteen seconds of TV for a query, not twenty. That's the one to remember.\n\nQuick toolkit check before you go. Claude's latest release adds a macOS sandbox setting that lets commands clone repos inside your project. Handy if you're prototyping with Claude Code.\n\nOh, and before I go, heard this one today. What do you call an Argentinian with a rubber toe? Roberto.\n\nRight, go have a good one.",
@@ -950,13 +993,5 @@
     "mp3_path": "episodes/2026-11-04.mp3",
     "mp3_bytes": 880416,
     "pub_date": "2026-11-03T23:51:42.842823+00:00"
-  },
-  {
-    "date": "2026-11-03",
-    "title": "AI UX Porridge - 2026-11-03",
-    "description": "Tuesday, 3 November 2026.\n\nIt's National Sandwich Day, so let's hope today's AI news doesn't leave you in a jam.\n\nFirst up, Y Combinator's Garry Tan has put a serious price tag on his AI addiction. He's spending between $100K and $200K a year on tokens—basically treating AI agents like a personal assistant that reads all his email, his Dropbox, even his therapy notes going back 20 years. He describes it as having a Jiminy Cricket on your shoulder at all times. Says the key is not treating agents like traditional software; you've got to let them be unpredictable and human-like to get real value.\n\nNext, there's some legal trouble brewing for Brave. The New York Times and several other outlets have sued the privacy-focused browser for allegedly scraping their content and passing it to AI companies like Anthropic and Perplexity. They're calling Brave a \"dealer and distributor of stolen copyrighted content.\" Brave built an index of over 30 billion web pages and also lets users bypass paywalls, which hasn't endeared them to publishers.\n\nNow for some design news. Starbucks is spending over $1 billion to undo what might be its biggest mistake. For years it optimised for speed—mobile ordering, faster pickups, smaller seating. But it forgot why people actually wanted to be there: the \"third place\" between home and work where you could linger. Under new CEO Brian Niccol, the company's bringing back comfortable chairs, longer dwell time, and now testing smaller coffeehouses with more flexible seating. It's not about getting people out faster anymore; it's about making them want to stay.\n\nLast one: Fanatics and the NHL just launched Hometown Remix, a leaguewide collection of 32 custom jerseys that use local symbolism and design to celebrate each team's home city. Every jersey was co-designed through workshops between Fanatics and the teams. It's a smart play on limited editions and city pride—the first jerseys hit the ice this weekend.\n\nQuick toolkit check before you go. Claude's got a bunch of new features in v2.1.317—added warnings for scheduled cloud tasks, checks before sending your email to the network, and some safety guardrails for agent callbacks. Oh, and before I go, heard this one today: what jam can't you eat? Traffic. Have a good one.",
-    "mp3_path": "episodes/2026-11-03.mp3",
-    "mp3_bytes": 839952,
-    "pub_date": "2026-11-03T01:27:17.367631+00:00"
   }
 ]
