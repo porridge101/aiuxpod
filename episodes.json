@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-16",
+    "title": "AI UX Porridge - 2026-12-16",
+    "description": "It's Wednesday, 16 December. It's also National Chocolate Covered Anything Day, so let's hope today's news doesn't leave you feeling a bit coated in nonsense. Ha. Anyway, on to it.\n\nFirst up... Britain's competition regulator has told Meta to let other AI agents onto WhatsApp. That follows Instinct being cut off from its users on the app. Meta says people can just use app stores, but the regulator's not buying that, and neither are the startups that got shut out.\n\nNext one... Google's Gemini Agent is rolling out in the Gemini app today, including here in Australia. It's proactive, works across apps, and can read your email, Drive, and calendar once you connect them. Google's trying again after its first agent, Spark, fizzled. That's a lot of access to hand over... and it's optional, so check those prompts before you tap yes.\n\nNow for some design news... Claude can now turn a text prompt into a home screen widget on iPhone, iPad, or Android. No app store review, no code. It's a small thing, but it's a glimpse of people prompting their own phone. Widgets get thirty requests a day per device, and they need a paid plan.\n\nLast one for today... Figma published a workflow where a coding agent uses its MCP server to pull an existing app into the canvas. Then it redesigns the onboarding flow before any production code changes. For anyone whose Figma files never quite match what shipped, that's worth a look.\n\nQuick toolkit check before you go. Claude's new widgets are one for your toolkit, since you can build one straight from a chat and drop it on your home screen. Oh, and before I go, heard this one today. What do you call a boy who stopped digging holes? Douglas. That's your porridge for today - see you tomorrow.",
+    "mp3_path": "episodes/2026-12-16.mp3",
+    "mp3_bytes": 703008,
+    "pub_date": "2026-12-15T14:42:04.615523+00:00",
+    "stories": [
+      {
+        "headline": "UK regulator tells Meta to open WhatsApp to AI agents",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/15/uks-cma-orders-whatsapp-to-allow-other-ai-agents-after-it-blocked-instinct/"
+      },
+      {
+        "headline": "Gemini Agent goes proactive, including in Australia",
+        "source": "Ars Technica AI",
+        "topic": "ai",
+        "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/"
+      },
+      {
+        "headline": "Claude makes home screen widgets from a prompt",
+        "source": "TechCrunch AI",
+        "topic": "design",
+        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      },
+      {
+        "headline": "Figma's MCP takes code back onto the canvas",
+        "source": "Figma Blog",
+        "topic": "design",
+        "link": "https://www.figma.com/blog/workflow-lab-mcp/"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Claude",
+        "link": "https://techcrunch.com/2026/12/15/claude-now-lets-you-create-widgets-on-ios-and-android/"
+      }
+    ],
+    "joke": "Q: What do you call a boy who stopped digging holes? A: Douglas.",
+    "national_day": "National Chocolate Covered Anything Day",
+    "voice": "en-GB-SoniaNeural"
+  },
+  {
     "date": "2026-12-15",
     "title": "AI UX Porridge - 2026-12-15",
     "description": "Tuesday, 15 December. It's also National Cupcake Day, so let's hope today's news doesn't leave you feeling crumby. Let's get into it.\n\nKicking off with... AI agents that can drive your Mac. OpenAI's new Skydive mode lets ChatGPT watch your screen through a live video feed and move your mouse while you talk or type. Instead of screenshot loops, it's a continuous view of the desktop. OpenAI says a task takes about two minutes instead of eleven, though accuracy looks similar. Windows is coming soon, apparently.\n\nMeanwhile... Google's new Gemini agent is rolling out in Australia, among a few other countries. It keeps one ongoing conversation, sends you a morning briefing, and only pings you when something's urgent. Proactive assistants are the new big fight, and this is Google's version.\n\nOver in design land... Fast Company reports the US passport application is now fully online, running as a chatbot interface. Photo upload, oath recording, login, and payment all happen in-chat, with a progress bar. It's a neat case study in turning a paper-heavy process into a conversation, and the UI-in-chat pattern is worth a look.\n\nAnd finally... a design lesson from Apple. The Verge reports Apple has held back Siri Recap and Live Rewind after privacy concerns and rough edges. One UX writer's take: the lesson is to signal the listening, not just hide it. Hang on... quick sip of tea... right, where was I. Apple's features are still in beta, so expect more polish first.\n\nAnyway, that's the lot for today. Keep an eye on Skydive. Next time you're designing an agent, ask yourself how it'll show the user what it's doing.\n\nQuick toolkit check before you go. Claude's latest release adds a /desktop command, so you can move a session into Claude Desktop, and a warning before a plugin marketplace removal deletes saved settings. Oh, and before I go, heard this one today. Why do bees hum? Because they don't know the words. That's your porridge for today - see you tomorrow.",
@@ -985,13 +1028,5 @@
     "mp3_path": "episodes/2026-11-05.mp3",
     "mp3_bytes": 968832,
     "pub_date": "2026-11-05T00:06:16.073131+00:00"
-  },
-  {
-    "date": "2026-11-04",
-    "title": "AI UX Porridge - 2026-11-04",
-    "description": "Wednesday, 4 November. It's National Candy Day, so let's hope today's AI news doesn't leave you bitter.\n\nFirst up, Anthropic's released FlashProve, a system that proves which AI model actually produced a given output. It's built on cryptographic fingerprints that don't reveal a model's weights — the internal numbers that define how it works. So users can verify they really got Claude and not some cheaper knockoff, and companies can't secretly swap models to cut costs. It's like a digital signature for AI.\n\nNext, there's a design trend worth paying attention to. UX Collective's covered how AI agents are exposing the same usability problems that humans hide. An agent hits a poorly labelled button or confusing form and just stops. It can't muddle through like we do. So these agents are becoming honest usability testers, and the places they get stuck are almost never exotic — they're the same broken interfaces people gloss over every day. Watching thousands of agent runs is basically a design audit you didn't have to pay for.\n\nNow for some design news on the visual side: Major League Baseball just finished a multiyear rebrand with Mother Design. They kept Jerry Dior's iconic 1968 batter logo but built an entire font system around it. Five custom typefaces — MLB Franklin, Clarendon, Flare, Block, Script — all pulled from early 20th-century baseball typography. It's a smart move: honouring tradition while building letterforms that work at retina scale and on tiny screens. Type design that carries 100 years of vernacular forward.\n\nLast one — data centers are getting creative with power. AI facilities stuck in years-long grid connection queues are now running converted jet engines. Pulled from retired aircraft, rebuilt to burn natural gas, they can have a data center operational in 24 months versus seven years for traditional grid hookups. It's not pretty, but it's fast, and companies like xAI are already using them. A sign of just how far power supply has fallen behind the AI buildout.\n\nQuick toolkit check before you go. Figma's enabling GitHub repository cloning by default now — no extra admin approval needed to import code. Claude's got a bunch of updates: better warnings for scheduled tasks picking up unasked connectors, and a check before sending your account email over the network. Oh, and before I go, heard this one today: When I make Eggs Benedict I only use metal plates... Because there's no plates like chrome for the hollandaise.",
-    "mp3_path": "episodes/2026-11-04.mp3",
-    "mp3_bytes": 880416,
-    "pub_date": "2026-11-03T23:51:42.842823+00:00"
   }
 ]
