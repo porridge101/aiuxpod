@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-17",
+    "title": "AI UX Porridge - 2026-12-17",
+    "description": "Thursday, 17 December. Happy Thursday, and it's also National Maple Syrup Day, so let's hope today's news doesn't get too sticky. Right, to business... Google has launched Titanium, its first dedicated cyber model. It's only going to a small group of trusted partners for now, through a new Fairwind Beacon tier. Google says those researchers found more than 100 zero-day bugs in 48 hours. Honestly? Impressive, and a little unnerving.\n\nOn a related note... a bipartisan group of US state attorneys general has sued Google, OpenAI, Anthropic, Meta and others. They want a judge to halt new high-risk AI until it's independently verified. Their argument is that old laws already cover this. No new law needed, they say.\n\nNow, design... Figma's agent now remembers your preferences for each file across chats. That means you don't have to re-explain your design system every session. Memory is limited to a single file for now. It's rolling out to everyone in the coming weeks.\n\nLastly... Adobe's new setting turns off all generative AI in Photoshop and Lightroom. Generative Fill and Expand show greyed out, so you can still see which tools use AI. It's a pattern worth watching, since Canva has its own AI kill switch too.\n\nQuick toolkit check before you go. Figma's agent now lives in Slack, so you can mention @Figma in a thread and act on feedback without leaving the conversation. Oh, and before I go, heard this one today: What do you call a cow with no legs? Ground beef. Catch you tomorrow.",
+    "mp3_path": "episodes/2026-12-17.mp3",
+    "mp3_bytes": 562752,
+    "pub_date": "2026-12-16T22:20:34.365546+00:00",
+    "stories": [
+      {
+        "headline": "Google launches Titanium cyber model",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/"
+      },
+      {
+        "headline": "States sue AI giants without new laws",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1057364/states-sue-ai-companies-over-ai-ultrahazardous-activity"
+      },
+      {
+        "headline": "Figma agent gets memory",
+        "source": "Figma Blog",
+        "topic": "design",
+        "link": "https://www.figma.com/blog/9-figma-agent-updates/"
+      },
+      {
+        "headline": "Adobe adds an AI kill switch",
+        "source": "Fast Company Co.Design",
+        "topic": "design",
+        "link": "https://www.fastcompany.com/91659213/adobe-easier-to-opt-out-of-ai?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Slack",
+        "link": "https://www.figma.com/release-notes/?title=figmas-agent-is-now-in-slack"
+      }
+    ],
+    "joke": "What do you call a cow with no legs? Ground beef.",
+    "national_day": "National Maple Syrup Day",
+    "voice": "en-CA-LiamNeural"
+  },
+  {
     "date": "2026-12-16",
     "title": "AI UX Porridge - 2026-12-16",
     "description": "It's Wednesday, 16 December. It's also National Chocolate Covered Anything Day, so let's hope today's news doesn't leave you feeling a bit coated in nonsense. Ha. Anyway, on to it.\n\nFirst up... Britain's competition regulator has told Meta to let other AI agents onto WhatsApp. That follows Instinct being cut off from its users on the app. Meta says people can just use app stores, but the regulator's not buying that, and neither are the startups that got shut out.\n\nNext one... Google's Gemini Agent is rolling out in the Gemini app today, including here in Australia. It's proactive, works across apps, and can read your email, Drive, and calendar once you connect them. Google's trying again after its first agent, Spark, fizzled. That's a lot of access to hand over... and it's optional, so check those prompts before you tap yes.\n\nNow for some design news... Claude can now turn a text prompt into a home screen widget on iPhone, iPad, or Android. No app store review, no code. It's a small thing, but it's a glimpse of people prompting their own phone. Widgets get thirty requests a day per device, and they need a paid plan.\n\nLast one for today... Figma published a workflow where a coding agent uses its MCP server to pull an existing app into the canvas. Then it redesigns the onboarding flow before any production code changes. For anyone whose Figma files never quite match what shipped, that's worth a look.\n\nQuick toolkit check before you go. Claude's new widgets are one for your toolkit, since you can build one straight from a chat and drop it on your home screen. Oh, and before I go, heard this one today. What do you call a boy who stopped digging holes? Douglas. That's your porridge for today - see you tomorrow.",
@@ -1020,13 +1063,5 @@
     "mp3_path": "episodes/2026-11-06.mp3",
     "mp3_bytes": 912960,
     "pub_date": "2026-11-05T23:57:09.406235+00:00"
-  },
-  {
-    "date": "2026-11-05",
-    "title": "AI UX Porridge - 2026-11-05",
-    "description": "Thursday, November 5th.\n\nFirst up, data centers. Election night was not kind to the AI industry's buildout plans. Voters across the country backed candidates and measures that flat-out oppose data center expansion, and nowhere's that clearer than Texas. Democrat Gina Hinojosa won the governor's race, James Talarico took the Senate seat, and Democrats took control of the Texas House for the first time in 24 years—all while making data centers a central campaign issue. The numbers are stark: out of 44 data center ballot measures across ten states, 38 passed to restrict or ban them. Developers are now scrambling, with projects that had power and permits suddenly facing 12 to 18-month delays. Texas was supposed to account for over 41 percent of new data center capacity in 2028. That math just changed.\n\nNow for some AI wearables news. Nothing's CEO Carl Pei announced the company's dropping its first AI-native product in December. He's being cagey about what it actually is—says it's got no screen, couldn't have been an app, and describes it as a productivity tool with personality. The industry's been hunting for its \"iPhone moment\" with pins, glasses, and pendants, but Pei reckons that's a dead end. We'll find out soon enough what Nothing's cooking up.\n\nOn the design front, Canva just laid off around 22 percent of its staff—1,271 people—in its first major restructuring ever. CEO Melanie Perkins said small changes won't cut it, and they need to refound the company with smaller, more empowered teams. It's a striking move for a company that's spent years going all in on AI-powered features. The real question underneath? How do you build a sustainable business when AI makes design work fast, cheap, and good all at once?\n\nLast one for today: how designers are actually using AI in their workflows. Three design experts—Marianne Ashton-Booth from ITV, David Sward from Siemens, and Nicolas Chatelain, a freelancer specializing in design systems—sat down to talk about what's changed. The consensus is clear: AI automates the easy parts, but the hard part—the thinking, the strategy, the decisions about what a system actually needs—that still belongs to humans. Figma's guidance on working with AI agents shows progress, but consistency without context just leaves you with a polished wrong answer.\n\nQuick toolkit check before you go. GitHub Copilot's now available directly in Xcode's coding assistant as of the beta—gives you another workflow option alongside the existing extension. And oh, before I go, heard this one today: I just emailed my senator to complain about the economy, but all I got was an out of office reply. Right, have a good one.",
-    "mp3_path": "episodes/2026-11-05.mp3",
-    "mp3_bytes": 968832,
-    "pub_date": "2026-11-05T00:06:16.073131+00:00"
   }
 ]
