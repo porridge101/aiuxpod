@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-18",
+    "title": "AI UX Porridge - 2026-12-18",
+    "description": "Friday, 18 December 2026. Happy Friday, you've basically made it. It's also Bake Cookies Day, so let's hope today's news doesn't leave you feeling half-baked.\n\nTop of the pile today... Mistral has released two new open-weight models, Nano and Flash 5. The company says Flash 5 is on par with DeepSeek's latest, and it's built to be cheap to run. Mistral reckons businesses might switch away from Chinese models for that reason. Plenty of people have been waiting for open models to catch up, so this one matters.\n\nNext up... Anthropic has published a catalogue of hundreds of AI-generated biology ideas, and it's offering up to 100 million dollars in grants for scientists to test them. That's a lot of money... yeah, a lot of money. Scientists are split on whether they want frontier labs setting the research agenda.\n\nSwitching to design... Lovable now lets you vibe-code native iOS and Android apps, not just websites. It handles the backend, testing and app store submission in one place. For designers, that's a big shift. It also might mean slower app store reviews as a flood of new apps arrives.\n\nLast but not least... Vibe-coded apps come with accessibility debt. Smashing Magazine points out that AI models miss a lot of what makes interfaces usable for people with disabilities. Honestly? Fair enough. If you're shipping faster, your accessibility checks need to speed up too.\n\nQuick toolkit check before you go. Claude's quick write beta now lets you dictate and draft text directly in almost any desktop app. And Microsoft Clarity can now spot Meta's Muse agent visiting your site.\n\nQuick toolkit check before you go. Claude's quick write beta now lets you dictate and draft text directly in almost any desktop app. And Microsoft Clarity can now spot Meta's Muse agent visiting your site. Oh, and before I go, heard this one today. Why did the teddy bear say no to dessert? Because she was stuffed. Have a great weekend - see you Monday.",
+    "mp3_path": "episodes/2026-12-18.mp3",
+    "mp3_bytes": 860400,
+    "pub_date": "2026-12-17T19:17:36.437738+00:00",
+    "stories": [
+      {
+        "headline": "Mistral's cheap open models take aim at China",
+        "source": "Wired AI",
+        "topic": "ai",
+        "link": "https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/"
+      },
+      {
+        "headline": "Anthropic opens up its biology conjectures",
+        "source": "The Decoder",
+        "topic": "ai",
+        "link": "https://the-decoder.com/anthropic-publishes-hundreds-of-ai-generated-biology-hypotheses/"
+      },
+      {
+        "headline": "Vibe-code native mobile apps with Lovable",
+        "source": "TechCrunch AI",
+        "topic": "design",
+        "link": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/"
+      },
+      {
+        "headline": "Vibe coding creates accessibility debt",
+        "source": "Smashing Magazine",
+        "topic": "design",
+        "link": "https://smashingmagazine.com/2026/12/accessibility-debt-vibe-coding/"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Claude",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation"
+      },
+      {
+        "tool": "Microsoft Clarity",
+        "link": "https://clarity.microsoft.com/blog/clarity-muse-agent-detection/"
+      }
+    ],
+    "joke": "Why did the teddy bear say no to dessert? Because she was stuffed.",
+    "national_day": "Bake Cookies Day",
+    "voice": "en-IN-NeerjaNeural"
+  },
+  {
     "date": "2026-12-17",
     "title": "AI UX Porridge - 2026-12-17",
     "description": "Thursday, 17 December. Happy Thursday, and it's also National Maple Syrup Day, so let's hope today's news doesn't get too sticky. Right, to business... Google has launched Titanium, its first dedicated cyber model. It's only going to a small group of trusted partners for now, through a new Fairwind Beacon tier. Google says those researchers found more than 100 zero-day bugs in 48 hours. Honestly? Impressive, and a little unnerving.\n\nOn a related note... a bipartisan group of US state attorneys general has sued Google, OpenAI, Anthropic, Meta and others. They want a judge to halt new high-risk AI until it's independently verified. Their argument is that old laws already cover this. No new law needed, they say.\n\nNow, design... Figma's agent now remembers your preferences for each file across chats. That means you don't have to re-explain your design system every session. Memory is limited to a single file for now. It's rolling out to everyone in the coming weeks.\n\nLastly... Adobe's new setting turns off all generative AI in Photoshop and Lightroom. Generative Fill and Expand show greyed out, so you can still see which tools use AI. It's a pattern worth watching, since Canva has its own AI kill switch too.\n\nQuick toolkit check before you go. Figma's agent now lives in Slack, so you can mention @Figma in a thread and act on feedback without leaving the conversation. Oh, and before I go, heard this one today: What do you call a cow with no legs? Ground beef. Catch you tomorrow.",
@@ -1055,13 +1102,5 @@
     "mp3_path": "episodes/2026-11-09.mp3",
     "mp3_bytes": 1006704,
     "pub_date": "2026-11-08T22:40:46.543468+00:00"
-  },
-  {
-    "date": "2026-11-06",
-    "title": "AI UX Porridge - 2026-11-06",
-    "description": "Friday, 6 November. Happy Friday, you've basically made it. It's also National Clean Your Refrigerator Day — so let's hope today's AI news doesn't leave you with any cold leftovers.\n\nFirst up, Airbnb's finally getting serious about its AI travel agent. They've announced it's launching in the first half of next year, and CEO Brian Chesky's been pretty clear about what makes it different. He reckons people actually enjoy planning trips — 80% of travellers say they like researching where to go and what to stay. So instead of a generic chatbot that just gives you an answer, Airbnb's building something purpose-built for travel with a richer interface. The idea is it'll help with inspiration and discovery, not replace that whole experience. Makes sense, honestly.\n\nNext one's about Meta's Muse AI getting a voice mode. You can now video call your Muse avatar in real time — it's got a cute animated character that expressions while you chat. Users in the US have access now, and it's rolling out to Meta's AI glasses and the Muse Charm wearable later this year. It's a bit uncanny if you're asking it to look like Mark Zuckerberg, but the feature works pretty smoothly.\n\nNow for some design news. There's a growing conversation about whether AI is actually ruining UX or just... accelerating what was already happening. One designer pointed out that the real question isn't whether AI replaces designers — it's whether we're measuring success by outcomes (did the user actually complete their task?) or just outputs (did we produce a wireframe?). The danger is when we stop caring whether the AI understands what it's doing. That's when accountability disappears.\n\nLast one for today, a bit lighter: Visit Norway just turned Trump's \"shithouse country\" comment into a marketing win. They updated their public toilet page to say \"Norway makes shithouses great again\" and started showcasing some genuinely stunning bathroom designs built into scenic routes. It's had 200,000 page views since Monday. Sometimes the best response is just... leaning into it.\n\nQuick toolkit check before you go. Figma's agent now generates vector illustrations and icons that are actually editable and ready to animate. Gemini Omni 1.2 Flash is live everywhere — 15-second videos, 30% cheaper, and way better at keeping faces and objects consistent across edits. Oh, and before I go, heard this one today: Why do programmers love dark mode? Because light attracts bugs. Have a good one.",
-    "mp3_path": "episodes/2026-11-06.mp3",
-    "mp3_bytes": 912960,
-    "pub_date": "2026-11-05T23:57:09.406235+00:00"
   }
 ]
