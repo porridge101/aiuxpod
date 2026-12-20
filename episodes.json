@@ -1,5 +1,52 @@
 [
   {
+    "date": "2026-12-21",
+    "title": "AI UX Porridge - 2026-12-21",
+    "description": "Monday, 21 December 2026. Sorry - it's Monday. I don't make the rules. It's also National Crossword Puzzle Day, so let's see if you can fill today's news in without a single clue going to waste.\n\nFirst up... Anthropic is putting limits on how its models can be used for AI research. Starting with the next Opus model, it'll block research on pretraining, which is the first stage of building large language models. Anthropic says it's for safety, stopping things moving too fast beyond human control. Plenty of people online reckon it's really about squeezing competitors. Honestly, probably both. Either way, the blocks won't be perfect, so expect some false positives.\n\nNext one... OpenAI says it's solved another Millennium Prize problem, the Birch and Swinnerton-Dyer conjecture. It's not verified yet, and the maths world will take years to sign off. But it's another sign AI is doing serious research.\n\nNow for some design news... Nielsen Norman Group's top UX articles of 2026 are worth bookmarking. The one that stuck with me is \"The Custodial Era of UX.\" AI lets teams build faster than anyone can evaluate, so UX has to speed up evaluation too.\n\nLast one for today... Figma's Data OS post shows how they give AI agents shared business context and reusable skills. The lesson for us is that context is the real product. Without it, agents just guess.\n\nHang on... quick sip of tea... right, where was I. Mixpanel's agent can now make changes in GitHub, Jira, Linear and Notion, which is a big step up from just reading data.\n\nQuick toolkit check before you go. Mixpanel's agent can now make changes in GitHub, Jira, Linear and Notion, but it pauses to confirm every change before running it. Gemini Helium is also now in GitHub Copilot's model picker for multistep agentic coding. Oh, and before I go, heard this one today. Why did the banana go to the doctor? Because he was not peeling well. Right, go have a good one.",
+    "mp3_path": "episodes/2026-12-21.mp3",
+    "mp3_bytes": 676656,
+    "pub_date": "2026-12-20T18:48:31.271243+00:00",
+    "stories": [
+      {
+        "headline": "Anthropic limits AI research on its models",
+        "source": "Anthropic News",
+        "topic": "ai",
+        "link": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+      },
+      {
+        "headline": "OpenAI claims a Millennium Prize solution",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem"
+      },
+      {
+        "headline": "NN/g's top UX articles of 2026",
+        "source": "Nielsen Norman Group",
+        "topic": "design",
+        "link": "https://www.nngroup.com/articles/top-articles-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+      },
+      {
+        "headline": "Figma's Data OS gives agents shared context",
+        "source": "Figma Blog",
+        "topic": "design",
+        "link": "https://www.figma.com/blog/how-we-built-a-data-ecosystem-for-ai-agents/"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Mixpanel",
+        "link": "https://docs.mixpanel.com/changelogs#2026-12-18"
+      },
+      {
+        "tool": "Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-18-gemini-helium-in-github-copilot/"
+      }
+    ],
+    "joke": "Why did the banana go to the doctor? He was not \"peeling\" well.",
+    "national_day": "National Crossword Puzzle Day",
+    "voice": "en-US-AndrewNeural"
+  },
+  {
     "date": "2026-12-18",
     "title": "AI UX Porridge - 2026-12-18",
     "description": "Friday, 18 December 2026. Happy Friday, you've basically made it. It's also Bake Cookies Day, so let's hope today's news doesn't leave you feeling half-baked.\n\nTop of the pile today... Mistral has released two new open-weight models, Nano and Flash 5. The company says Flash 5 is on par with DeepSeek's latest, and it's built to be cheap to run. Mistral reckons businesses might switch away from Chinese models for that reason. Plenty of people have been waiting for open models to catch up, so this one matters.\n\nNext up... Anthropic has published a catalogue of hundreds of AI-generated biology ideas, and it's offering up to 100 million dollars in grants for scientists to test them. That's a lot of money... yeah, a lot of money. Scientists are split on whether they want frontier labs setting the research agenda.\n\nSwitching to design... Lovable now lets you vibe-code native iOS and Android apps, not just websites. It handles the backend, testing and app store submission in one place. For designers, that's a big shift. It also might mean slower app store reviews as a flood of new apps arrives.\n\nLast but not least... Vibe-coded apps come with accessibility debt. Smashing Magazine points out that AI models miss a lot of what makes interfaces usable for people with disabilities. Honestly? Fair enough. If you're shipping faster, your accessibility checks need to speed up too.\n\nQuick toolkit check before you go. Claude's quick write beta now lets you dictate and draft text directly in almost any desktop app. And Microsoft Clarity can now spot Meta's Muse agent visiting your site.\n\nQuick toolkit check before you go. Claude's quick write beta now lets you dictate and draft text directly in almost any desktop app. And Microsoft Clarity can now spot Meta's Muse agent visiting your site. Oh, and before I go, heard this one today. Why did the teddy bear say no to dessert? Because she was stuffed. Have a great weekend - see you Monday.",
@@ -1094,13 +1141,5 @@
     "mp3_path": "episodes/2026-11-10.mp3",
     "mp3_bytes": 965232,
     "pub_date": "2026-11-10T01:52:32.667604+00:00"
-  },
-  {
-    "date": "2026-11-09",
-    "title": "AI UX Porridge - 2026-11-09",
-    "description": "Monday, 9 November. Sorry—it's Monday. I don't make the rules. It's also World Freedom Day, so let's hope today's news leaves you free from bad decisions.\n\nFirst up, Nvidia's board is launching an independent investigation into CEO Jensen Huang. Reports surfaced that he had a romantic relationship with an AI executive from Megaspeed, a company that's a customer of Nvidia. US officials believe she was working as a Chinese spy. Huang's admitted the relationship happened and says he's fully cooperating with the inquiry. The board has no evidence that company secrets were actually compromised, but they're digging into everything anyway.\n\nNext one, Apple's pushing Siri hard to catch up with smarter AI agents. CEO John Ternus is apparently pressuring Craig Federighi to accelerate the roadmap. Future versions will control Apple's own apps first—things like cropping photos or organizing tabs—landing in iOS 27.3. Later in the spring, Siri's supposed to work with third-party apps like Grubhub and OpenTable. The real goal is making Siri genuinely agentic, meaning it can track goals and pursue multi-step tasks without you triggering every single step.\n\nNow for some design news. There's been a lot of talk lately about what it actually means for a design system to be AI-ready. Most teams are chasing the same tactical moves: making docs machine-readable, encoding design tokens, building LLM skills. But readiness itself is still fuzzy. One design systems leader points out that stakeholder expectations are racing way ahead of what AI can actually deliver. Design systems are being positioned as infrastructure for AI while also getting routed around entirely. It's weird timing, but thinking clearly about readiness matters more than just copying everyone else's playbook.\n\nLast one for today: there's a piece on Medium that really lands on something important. As AI gets better at the production side of design—turning ideas into polished prototypes in minutes—the gap between good design thinking and good design output is widening. A designer who can vibe-code a beautiful prototype solving the wrong problem is just producing noise. The real skill is thinking clearly about the problem first. The tools accelerate your thinking; they shouldn't replace it.\n\nQuick toolkit check before you go. Slack pushed a routine maintenance release with some bug fixes. Not much to write home about. Oh, and before I go, heard this one today: What do you call a medieval lamp? A knight light. Right, have a good one.",
-    "mp3_path": "episodes/2026-11-09.mp3",
-    "mp3_bytes": 1006704,
-    "pub_date": "2026-11-08T22:40:46.543468+00:00"
   }
 ]
