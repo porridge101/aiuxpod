@@ -1,5 +1,48 @@
 [
   {
+    "date": "2026-12-22",
+    "title": "AI UX Porridge - 2026-12-22",
+    "description": "Tuesday, 22 December. It's also National Cookie Exchange Day, so let's see if today's news can hold its own. Honestly, it's a crumby job, but somebody has to do it.\n\nFirst up... Anthropic's new Claude models, Opus 5.6 and Sonnet 5.6, are out. They're better at coding, analysis and design, and the price per token hasn't changed. Sonnet is now the default on the free plan. Opus 5.6 is much stronger at spatial reasoning and front-end web work, which matters if you build interfaces.\n\nNext one... Over at The Verge, a new AI agent called Instinct can now recommend Amazon products, which is a rare approved shopping link. You still finish checkout yourself, on Amazon's app or site. It's a neat way to keep the buying step in Amazon's hands.\n\nNow for some design news... LukeW has a piece on malleable software. AI lets people reshape learning material into whatever format suits them. His examples turn a guitar lesson into tab, intervals or standard notation. The point is that material can keep adapting until it clicks.\n\nLast one for today... Over at Google, a Cloud blog post admitted that with AI search, far fewer people click through to the original sources. Google pulled it and apologised for an editorial lapse. For anyone designing content or landing pages, that's a reminder that traffic patterns are shifting under our feet.\n\nQuick toolkit check before you go. Claude Opus 5.6 and Sonnet 5.6 are now generally available in GitHub Copilot, so you can pick them from the model picker in VS Code and the cloud agent. Oh, and before I go, heard this one today: What do you call a witch at the beach? A sandwich. Right, go have a good one.",
+    "mp3_path": "episodes/2026-12-22.mp3",
+    "mp3_bytes": 698544,
+    "pub_date": "2026-12-21T22:13:06.849254+00:00",
+    "stories": [
+      {
+        "headline": "Claude Opus and Sonnet 5.6 land",
+        "source": "Anthropic News",
+        "topic": "ai",
+        "link": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+        "headline": "Instinct gets Amazon listings",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/tech/1060096/amazon-shopping-instinct-ai-agent-integration"
+      },
+      {
+        "headline": "Malleable software for learning",
+        "source": "LukeW",
+        "topic": "design",
+        "link": "https://www.lukew.com/ff/2178/learning-through-malleable-software"
+      },
+      {
+        "headline": "Google's deleted blog post on AI search clicks",
+        "source": "TechCrunch AI",
+        "topic": "design",
+        "link": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-21-claude-opus-5-6-and-claude-sonnet-5-6-in-github-copilot/"
+      }
+    ],
+    "joke": "Setup: What do you call a witch at the beach? Punchline: A sandwich.",
+    "national_day": "National Cookie Exchange Day",
+    "voice": "en-AU-NatashaNeural"
+  },
+  {
     "date": "2026-12-21",
     "title": "AI UX Porridge - 2026-12-21",
     "description": "Monday, 21 December 2026. Sorry - it's Monday. I don't make the rules. It's also National Crossword Puzzle Day, so let's see if you can fill today's news in without a single clue going to waste.\n\nFirst up... Anthropic is putting limits on how its models can be used for AI research. Starting with the next Opus model, it'll block research on pretraining, which is the first stage of building large language models. Anthropic says it's for safety, stopping things moving too fast beyond human control. Plenty of people online reckon it's really about squeezing competitors. Honestly, probably both. Either way, the blocks won't be perfect, so expect some false positives.\n\nNext one... OpenAI says it's solved another Millennium Prize problem, the Birch and Swinnerton-Dyer conjecture. It's not verified yet, and the maths world will take years to sign off. But it's another sign AI is doing serious research.\n\nNow for some design news... Nielsen Norman Group's top UX articles of 2026 are worth bookmarking. The one that stuck with me is \"The Custodial Era of UX.\" AI lets teams build faster than anyone can evaluate, so UX has to speed up evaluation too.\n\nLast one for today... Figma's Data OS post shows how they give AI agents shared business context and reusable skills. The lesson for us is that context is the real product. Without it, agents just guess.\n\nHang on... quick sip of tea... right, where was I. Mixpanel's agent can now make changes in GitHub, Jira, Linear and Notion, which is a big step up from just reading data.\n\nQuick toolkit check before you go. Mixpanel's agent can now make changes in GitHub, Jira, Linear and Notion, but it pauses to confirm every change before running it. Gemini Helium is also now in GitHub Copilot's model picker for multistep agentic coding. Oh, and before I go, heard this one today. Why did the banana go to the doctor? Because he was not peeling well. Right, go have a good one.",
@@ -1133,13 +1176,5 @@
     "mp3_path": "episodes/2026-11-11.mp3",
     "mp3_bytes": 1009296,
     "pub_date": "2026-11-10T23:57:10.160804+00:00"
-  },
-  {
-    "date": "2026-11-10",
-    "title": "AI UX Porridge - 2026-11-10",
-    "description": "It's Tuesday, November 10th. It's also National Vanilla Cupcake Day—hope today's news doesn't leave you feeling half-baked.\n\nFirst up, Anthropic's pushing ahead with its IPO despite the chaos around Nvidia. The company's setting a valuation range this week and plans to start trading next Thursday or Friday. Some investors are pushing for valuations below $1.5 trillion—still big, but down from the $2 trillion they were talking about months ago. The Nvidia CEO scandal has rattled the whole industry, but it hasn't deterred Anthropic from moving forward.\n\nNext, Jensen Huang's withdrawn from a bunch of high-profile speaking gigs, including the ElevenLabs Summit and the Anthropic CEO Forum. This comes after he admitted to an affair with Alice Huang, a woman US intelligence believes was spying for China. The company's launched a formal investigation, and securities lawyers are already lining up. Multiple firms have announced they're investigating whether Nvidia misled investors about Huang's ties to Megaspeed, the Singapore-based company where Alice Huang worked.\n\nNow for some design news. A Berlin designer, Hanne Willmann, is bringing her minimalist approach to kids' furniture. She's just become chief design officer at Piccalio, a LA-based startup, and is creating pieces inspired by 1970s Swiss design—clean lines, interesting curves, quality over cuteness. She reckons kids have better taste than we give them credit for.\n\nLast one: Allison Ellsworth, who sold her prebiotic soda brand Poppi to PepsiCo for nearly $2 billion, is back with Jetty—a line of sports and performance drinks. But here's the twist: it's not marketed at athletes. She's going after everyday wellness—hot girl walks, post-Pilates hydration, that kind of thing. Lower sodium than leading brands, no artificial stuff. Launches today at Target, Amazon, Whole Foods, and Sprouts.\n\nQuick toolkit check before you go. Claude Fable 5.2 is now in GitHub Copilot for Pro+, Business, and Enterprise users—it handles complex, multistep coding tasks across large codebases. Mixpanel dropped the cap on saved reports across all plans, so no more deleting old ones to make room for new analysis.\n\nOh, and before I go, heard this one today: an atom walks into a bar and the bartender says, \"You don't look very happy.\" Atom says, \"I lost an electron.\" Bartender asks, \"Are you sure?\" Atom says, \"I am positive!\"",
-    "mp3_path": "episodes/2026-11-10.mp3",
-    "mp3_bytes": 965232,
-    "pub_date": "2026-11-10T01:52:32.667604+00:00"
   }
 ]
