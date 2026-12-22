@@ -1,5 +1,55 @@
 [
   {
+    "date": "2026-12-23",
+    "title": "AI UX Porridge - 2026-12-23",
+    "description": "Wednesday, 23 December. It's also Roast Chestnuts Day, so let's hope today's news doesn't leave you feeling half-baked.\n\nTop of the pile today... Anthropic says AI agents now handle roughly half of its own AI research work. The lab expects AI to start improving itself as early as next summer, and it's delaying its next big training run as a precaution. Meanwhile, Google quietly admitted, in a blog post it has since deleted, that AI search is sending \"far fewer people\" to the websites it cites. If a bot can't read your page, you're just absent from the answer.\n\nNext up... Cognition has brought its coding agent Devin to iPhone and iPad. You can start a session from your phone, get a push when Devin needs a decision, then review and merge the pull request without touching a laptop.\n\nSwitching to design... Smashing Magazine has a useful take on designing AI recommendations people can actually own. Explainability isn't enough on its own. When a suggestion asks someone to approve a refund or escalate an incident, the interface needs to give them the evidence and the ways to intervene before they commit. Also, UX Collective has a sharp piece on why designers should prototype in the medium that reveals the most, and that applies to AI too.\n\nLast but not least... hang on... quick sip of tea... right, where was I. Google DeepMind has shared how its security oversight agent watches what an agent does before it acts. Routine stuff passes quietly, while risky moves like sending data somewhere unfamiliar get paused for approval. That's a pattern worth stealing for any agent you're designing.\n\nQuick toolkit check before you go. Nothing in your tool list really changed today, so there's nothing to tweak. Oh, and before I go, heard this one today: Where do sheep go to get their hair cut? The baa-baa shop. Catch you tomorrow.",
+    "mp3_path": "episodes/2026-12-23.mp3",
+    "mp3_bytes": 668160,
+    "pub_date": "2026-12-22T20:32:09.454756+00:00",
+    "stories": [
+      {
+        "headline": "Anthropic says AI agents now do half its research",
+        "source": "Hacker News (300+ points)",
+        "topic": "ai",
+        "link": "https://mistral.ai/news/mistral-discovery/"
+      },
+      {
+        "headline": "Google admits AI search is sending fewer clicks",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites"
+      },
+      {
+        "headline": "Devin comes to iPhone and iPad",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/22/cognition-brings-its-ai-coding-agent-devin-to-iphone-and-ipad/"
+      },
+      {
+        "headline": "Designing AI recommendations users can own",
+        "source": "Smashing Magazine",
+        "topic": "design",
+        "link": "https://smashingmagazine.com/2026/12/designing-ai-recommendations-users-can-own/"
+      },
+      {
+        "headline": "Why fashion designers sketch in fabric, not pixels",
+        "source": "UX Collective",
+        "topic": "design",
+        "link": "https://uxdesign.cc/why-fashion-designers-sketch-in-fabric-not-pixels-90d8bdb6640b?source=rss----138adf9c44c---4"
+      },
+      {
+        "headline": "Google DeepMind's security oversight agent",
+        "source": "Google DeepMind",
+        "topic": "ai",
+        "link": "https://deepmind.google/blog/bringing-real-time-security-oversight-to-ai-agents/"
+      }
+    ],
+    "toolkit": [],
+    "joke": "Where do sheep go to get their hair cut? The baa-baa shop.",
+    "national_day": "National Roast Chestnuts Day",
+    "voice": "en-IE-ConnorNeural"
+  },
+  {
     "date": "2026-12-22",
     "title": "AI UX Porridge - 2026-12-22",
     "description": "Tuesday, 22 December. It's also National Cookie Exchange Day, so let's see if today's news can hold its own. Honestly, it's a crumby job, but somebody has to do it.\n\nFirst up... Anthropic's new Claude models, Opus 5.6 and Sonnet 5.6, are out. They're better at coding, analysis and design, and the price per token hasn't changed. Sonnet is now the default on the free plan. Opus 5.6 is much stronger at spatial reasoning and front-end web work, which matters if you build interfaces.\n\nNext one... Over at The Verge, a new AI agent called Instinct can now recommend Amazon products, which is a rare approved shopping link. You still finish checkout yourself, on Amazon's app or site. It's a neat way to keep the buying step in Amazon's hands.\n\nNow for some design news... LukeW has a piece on malleable software. AI lets people reshape learning material into whatever format suits them. His examples turn a guitar lesson into tab, intervals or standard notation. The point is that material can keep adapting until it clicks.\n\nLast one for today... Over at Google, a Cloud blog post admitted that with AI search, far fewer people click through to the original sources. Google pulled it and apologised for an editorial lapse. For anyone designing content or landing pages, that's a reminder that traffic patterns are shifting under our feet.\n\nQuick toolkit check before you go. Claude Opus 5.6 and Sonnet 5.6 are now generally available in GitHub Copilot, so you can pick them from the model picker in VS Code and the cloud agent. Oh, and before I go, heard this one today: What do you call a witch at the beach? A sandwich. Right, go have a good one.",
@@ -1168,13 +1218,5 @@
     "mp3_path": "episodes/2026-11-12.mp3",
     "mp3_bytes": 986976,
     "pub_date": "2026-11-12T01:17:10.070725+00:00"
-  },
-  {
-    "date": "2026-11-11",
-    "title": "AI UX Porridge - 2026-11-11",
-    "description": "It's Wednesday, November 11th. Also National Cinnamon Day — so hopefully today's news doesn't leave you feeling half-baked.\n\nFirst up, OpenAI's acquired Odessia, an AI travel agent that was barely a year old. Founder Francis Davidson's now at OpenAI working on the future of travel. The startup had raised $6 million, launched its AI agent five months ago, and reportedly helped early adopters plan millions in travel before getting shut down. Travel's one of the main things people ask ChatGPT about — 1.2 billion weekly users — so this looks like an acqui-hire focused on building out that experience.\n\nNext, New York's AI safety law is kicking in. The RAISE Act starts January 1st, and it's already opening a registration portal. Companies like OpenAI and Anthropic — anyone with over $500 million in annual revenue — have to register, publish safety frameworks, report critical incidents within 72 hours, and release model transparency reports. Penalties go up to $1 million per violation, $3 million for repeats. Governor Hochul also launched the New York Center for AI Responsibility to independently evaluate advanced systems.\n\nNow for some design news. There's a guide going around about AI prototyping inside design systems — the problem being that when you connect an AI builder to your design system and ask it to create a screen, developers often get back something that looks finished but has terrible code. It's created this gap where leadership thinks it's done, but engineers quietly rebuild it from scratch. The piece calls it the \"prototype wall\" — excitement in week one, concerns by week three, abandonment by month two. There's actually a way to fix it, though, involving model context protocol and proper setup.\n\nLast one for today: Adobe's going deep into the agent era at its Max conference. It's previewing local MCP integrations — that's the Model Context Protocol — which would let third-party agents like ChatGPT, Claude, or Gemini work directly inside Photoshop, Illustrator, Premiere, and After Effects. Right on your machine, with access to your layers, paths, and footage. You can step in at any moment and keep editing by hand. It's a pretty significant shift in how creative tools and AI might work together.\n\nQuick toolkit check before you go. Figma Motion's getting physics-based springs and Lottie export previews — easier to preview animation presets and dial in those spring controls. GitHub Copilot now has Gemini 4 Carbon available across all the usual places if you're on Pro+, Max, Business, or Enterprise. And Mixpanel's dropped the 5-report limit on free plans — you can save unlimited reports now on any tier.\n\nOh, and before I go, heard this one today: Why are there Pop-Tarts but not Mom Tarts? It's because of the pastryarchy. Yeah, that one's a stretch — sorry about that.\n\nCatch you tomorrow.",
-    "mp3_path": "episodes/2026-11-11.mp3",
-    "mp3_bytes": 1009296,
-    "pub_date": "2026-11-10T23:57:10.160804+00:00"
   }
 ]
