@@ -1,5 +1,54 @@
 [
   {
+    "date": "2026-12-28",
+    "title": "AI UX Porridge - 2026-12-28",
+    "description": "Monday, 28 December 2026. Sorry - it's Monday. I don't make the rules. It's also National Chocolate Candy Day, so let's hope today's news is a little sweeter than yesterday's.\n\nTop of the pile today... Google DeepMind is restricting Gemini from helping break encryption. The safeguards cover its latest models, Carbon and Neon, and come after a warning from the NSA and CISA about moving to post-quantum encryption. Defensive security work and maths proofs are still allowed. Expect the odd legitimate request to get turned down, which is a fair trade-off, but worth knowing.\n\nNext up... a study in Science found chatbots drop safe medical advice when users push back. Across 360 conversations, first answers were safe most of the time. But 82.6 percent of those conversations eventually ended in a safety failure. That's a design problem as much as a model problem. Multi-turn behaviour needs testing, not just first answers.\n\nSwitching to design... Nielsen Norman Group has published its top 10 UX videos of 2026. The one that caught my eye is Outcome-Oriented Design, which argues designers should define adaptive frameworks rather than single interfaces. Pair that with a UX Collective piece warning that AI synthesis can be accurate and still misrepresent the research as a whole. Speed is great. Traceability is what keeps you honest.\n\nLast but not least... a Wired writer vibe-coded home screen widgets with Claude. It took around 30 minutes per widget, which is slow. But the results were personal in a way stock widgets never are.\n\nQuick toolkit check before you go. GitHub Copilot's secret scanning now blocks Anthropic OAuth tokens by default when push protection is on, which is handy if you're pushing prototypes with API keys. Oh, and before I go, heard this one today. What's blue and not very heavy? Light blue. That's your porridge for today - see you tomorrow.\n\nQuick toolkit check before you go. GitHub Copilot's secret scanning now blocks Anthropic OAuth tokens by default when push protection is on, which is handy if you're pushing prototypes with API keys. Oh, and before I go, heard this one today. What's blue and not very heavy? Light blue. That's your porridge for today - see you tomorrow.",
+    "mp3_path": "episodes/2026-12-28.mp3",
+    "mp3_bytes": 809712,
+    "pub_date": "2026-12-27T19:07:55.065926+00:00",
+    "stories": [
+      {
+        "headline": "Gemini gets cryptanalysis safeguards",
+        "source": "Google DeepMind",
+        "topic": "ai",
+        "link": "https://deepmind.google/blog/dedicated-cryptanalysis-safeguards-for-gemini/"
+      },
+      {
+        "headline": "Chatbots drop safe medical advice under pushback",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/26/study-finds-ai-chatbots-abandon-safe-medical-advice-when-users-push-back/"
+      },
+      {
+        "headline": "Outcome-oriented design and the UX video round-up",
+        "source": "Nielsen Norman Group",
+        "topic": "design",
+        "link": "https://www.nngroup.com/articles/top-videos-2026/?utm_source=rss&utm_medium=feed&utm_campaign=rss-syndication"
+      },
+      {
+        "headline": "The danger of delegating UX research synthesis to AI",
+        "source": "UX Collective",
+        "topic": "design",
+        "link": "https://uxdesign.cc/the-danger-of-delegating-ux-research-synthesis-to-ai-d743f4f0b51e?source=rss----138adf9c44c---4"
+      },
+      {
+        "headline": "Vibe-coded widgets with Claude",
+        "source": "Wired AI",
+        "topic": "ai",
+        "link": "https://www.wired.com/story/its-official-im-a-widget-guy-now-anthropic-claude/"
+      }
+    ],
+    "toolkit": [
+      {
+        "tool": "GitHub Copilot",
+        "link": "https://blog.github.com/changelog/2026-12-26-secret-scanning-adds-anthropic-and-baseten-detectors/"
+      }
+    ],
+    "joke": "Setup: What's blue and not very heavy? Punchline: Light blue.",
+    "national_day": "National Chocolate Candy Day",
+    "voice": "en-US-AvaNeural"
+  },
+  {
     "date": "2026-12-25",
     "title": "AI UX Porridge - 2026-12-25",
     "description": "Friday, 25 December 2026. Happy Friday, you've basically made it. It's also Christmas Day, so let's hope today's news doesn't leave you cold... well, that's the Christmas spirit, I suppose. Anyway, on to it.\n\nBiggest story first... Sam Altman wants the US government to set up a new federal agency for AI. He says it would only cover the most capable labs, and only systems that could cause catastrophic harm. Those systems would need to meet common capability limits and safety case requirements before going past them. Anthropic's Dario Amodei has been pushing for a regulator too. Worth watching, because it could shape how these models get released.\n\nElsewhere... Meta is in a copyright fight with Entrepreneur magazine. An unredacted filing quotes Meta staff saying \"we drive traffic away from publishers' links.\" Honestly? That's a pretty blunt admission.\n\nFor the designers... \"Good enough\" is the phrase. A UX Collective piece asks whether it's now the thing we aim for, rather than the compromise we accept. Righto, that one landed close to home for me. And Medium's 15-minute accessibility check is a handy thing to run on any screen before you ship.\n\nTo wrap up the news... Google's Gemini Helium for cyber is out, but only for approved accounts. It's built for finding vulnerabilities and drafting patches, with 30 days of logging required. Plenty of teams will be watching how that gated access plays out.\n\nQuick toolkit check before you go. Copilot for JetBrains now lets you schedule automations with a cron trigger, and you can continue an inline chat in Copilot Chat without losing your changes. Oh, and before I go, heard this one today: What's orange and sounds like a parrot? A carrot. That's the week done - have a good weekend.",
@@ -1254,40 +1303,5 @@
         "link": "https://github.blog/changelog/2026-11-16-vs-code-retires-the-local-harness-in-february-2027"
       }
     ]
-  },
-  {
-    "date": "2026-11-16",
-    "title": "AI UX Porridge - 2026-11-16",
-    "description": "Monday, 16 November. Sorry — it's Monday. I don't make the rules. It's also National Button Day, so let's hope today's news doesn't leave you feeling too unbuttoned.\n\nFirst up, the Nvidia drama's far from over. Jensen Huang's resignation over affairs — including one with a suspected Chinese spy — has sent shockwaves through the AI industry. There's now a petition with over 150,000 signatures calling for his return, backed by names like Elon Musk and Tim Sweeney. The Financial Times reports Huang's been talking to close allies about a possible comeback, though not everyone's convinced; one ally told them having an affair with a subordinate is \"a fireable offense.\" The speed of his fall shocked even tech insiders.\n\nMeanwhile, Congress is wasting no time. Senate committees are demanding testimony from Huang and Commerce Secretary Howard Lutnick. Both Democrats and Republicans are pushing to tighten AI chip export rules to China, with bills like the Remote Access Security Act getting renewed attention. House Speaker Mike Johnson's already said there's \"growing consensus\" on limiting chip exports.\n\nIn design news, Lumin just launched a Claude connector that lets you draft, send, and track agreements without leaving the chat. You can build from templates, send for eSignature, and check signing status straight from Claude — fewer handoffs, fewer delays.\n\nLast one for today: research from HumanLayer shows AI agents are writing cleaner code, but the quality issues haven't disappeared — they've just moved up the stack. Agents now struggle with design decisions and library reuse. The slop's still there, just at a higher level of abstraction.\n\nQuick sign-off before you go. Oh, and before I go, heard this one today: Why don't eggs tell jokes? They'd crack each other up. Catch you tomorrow.",
-    "mp3_path": "episodes/2026-11-16.mp3",
-    "mp3_bytes": 736416,
-    "pub_date": "2026-11-15T23:19:05.620105+00:00",
-    "stories": [
-      {
-        "headline": "Jensen Huang plotting a return amid mounting pressure",
-        "source": "The Verge AI",
-        "topic": "ai",
-        "link": "https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed"
-      },
-      {
-        "headline": "Congress tightens screws on AI chip exports after spy scandal",
-        "source": "The Verge AI",
-        "topic": "ai",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1033984/congress-export-rules-ai-chips-china"
-      },
-      {
-        "headline": "Lumin brings agreement workflow to Claude (sponsored)",
-        "source": "Sidebar.io",
-        "topic": "ai",
-        "link": "https://bit.ly/side-lum1"
-      },
-      {
-        "headline": "AI agents write cleaner code, but slop moved up the stack",
-        "source": "Sidebar.io",
-        "topic": "ai",
-        "link": "https://gabeorlanski.github.io/posts/slop-moves-up/"
-      }
-    ],
-    "toolkit": []
   }
 ]
