@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-30",
+    "title": "AI UX Porridge - 2026-12-30",
+    "description": "Wednesday, 30 December 2026. It's also National Bacon Day, so let's hope today's news doesn't leave you feeling a bit cured of anything. Sorry, I'll see myself out.\n\nBiggest story first. Anthropic pulled a hidden module out of the Claude Desktop app. It was called Umber Finch, and it quietly collected data about people's computers. A developer found it, people got upset, and Anthropic has now apologised and says it's deleting the data. The company also admitted the code went further than it needed to. Which, honestly, is the least you'd hope for.\n\nElsewhere, Microsoft tested AI coding agents against each other, and the ones with no boss did better. They decided for themselves who did what. Kind of a wild thing to hear, but it's a useful pattern to think about when you're designing agent workflows.\n\nFor the designers... Smashing Magazine ran a piece on manual versus automated accessibility testing. The short version is that each one misses things the other catches, so you really want both. Then there's a UX Collective piece on explaining what you rejected. Honestly, that's one of the most underrated design skills there is.\n\nTo wrap up the news... Sony has reportedly been training AI on PlayStation account data for months. The policy change was dated back to September, and the notice only went out recently. There's no clear way to opt out, which is the bit that should bother anyone building consent flows.\n\nQuick toolkit check before you go. Nothing new to report for your tools today, so let's get to the joke.\n\nOh, and before I go, heard this one today. What do you call a deer with no eyes? No eye deer. That's me - back tomorrow.",
+    "mp3_path": "episodes/2026-12-30.mp3",
+    "mp3_bytes": 671904,
+    "pub_date": "2026-12-29T21:31:55.122519+00:00",
+    "stories": [
+      {
+        "headline": "Anthropic pulls hidden Claude scanning module",
+        "source": "TechCrunch AI",
+        "topic": "ai",
+        "link": "https://techcrunch.com/2026/12/29/nvidias-ai-empire-a-look-at-its-top-startup-investments/"
+      },
+      {
+        "headline": "AI coding agents work better with no boss",
+        "source": "The Decoder",
+        "topic": "ai",
+        "link": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/"
+      },
+      {
+        "headline": "Manual and automated accessibility testing each miss things",
+        "source": "Smashing Magazine",
+        "topic": "design",
+        "link": "https://smashingmagazine.com/2026/12/manual-vs-automated-accessibility-testing/"
+      },
+      {
+        "headline": "Explaining what you rejected is a core design skill",
+        "source": "UX Collective",
+        "topic": "design",
+        "link": "https://uxdesign.cc/one-of-your-most-valuable-design-skills-is-explaining-what-you-rejected-40fc0798c884?source=rss----138adf9c44c---4"
+      },
+      {
+        "headline": "PlayStation trained AI on personal data for months",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training"
+      }
+    ],
+    "toolkit": [],
+    "joke": "Setup: What do you call a deer with no eyes? Punchline: No eye deer.",
+    "national_day": "National Bacon Day",
+    "voice": "en-ZA-LeahNeural"
+  },
+  {
     "date": "2026-12-29",
     "title": "AI UX Porridge - 2026-12-29",
     "description": "Tuesday, the 29th of December. It's also Tick Tock Day, so let's make sure this episode doesn't run out of time. Let's get into it.\n\nLet's start with... Google has added guardrails to stop its latest Gemini models being used to break widely used cryptography. It follows a scare that sent crypto prices tumbling, after Anthropic and OpenAI flagged weaknesses in internet encryption. Google says using its models to weaken cryptography is now explicitly prohibited. Worth knowing if you build anything that touches security.\n\nAlso worth knowing... Trump has said he won't sign the Export Controls Modernization Act, but it'll become law anyway. It bans sales of Nvidia's most advanced Blackwell chips to China, and it requires location checks on AI chips before export. China has threatened to retaliate.\n\nDesign corner now... Google is changing how Ad Manager works for AI agents. From January 2027, agents and autonomous browsers need explicit permission to touch it. If you've been automating Ad Manager through a browser, you'll need to move to the official APIs.\n\nOne more before you go... A new benchmark called Senior SWE-bench found AI coding agents do far better with specific instructions. Vague prompts mostly hurt whether the code works at all. Code quality barely moved. The new- actually, let me back up a second. The point is, your prompts still matter a lot.\n\nQuick toolkit check before you go. Claude Desktop had a hidden device check called Umber Finch, and Anthropic has now turned it off and removed it in version 20.3155.2. If you're running a Claude Desktop build from 15 to 28 December, it's worth checking your logs. Oh, and before I go, heard this one today. Where do you take someone who has been injured in a Peek-a-boo accident? To the I.C.U. That's me - back tomorrow.",
@@ -1251,50 +1295,6 @@
       {
         "tool": "GitHub Copilot",
         "link": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-18",
-    "title": "AI UX Porridge - 2026-11-18",
-    "description": "Wednesday, 18 November. It's Mickey Mouse Day, so let's hope today's tech news doesn't turn you into a mouse trap.\n\nFirst up, Nvidia's earnings landed yesterday and they're crushing it—$115.8 billion in revenue, up 103% year-on-year, and the company's already projecting another record quarter at $130 billion. What's wild is that this happened right after Jensen Huang resigned over personal conduct issues. CFO Colette Kress, now interim CEO, made it clear the board has no plans to bring him back, but honestly, the financial results speak louder than the drama.\n\nNext one's about geopolitics and chips. Nvidia is ditching its China deal—no more H200 sales through that controversial loophole Huang had negotiated with Trump. At the same time, the US just closed another workaround: foreign data centers in places like Singapore and Malaysia will now need a license to buy advanced AI chips. That's going to cost Nvidia real revenue, though new export rules came down Monday that basically say demand for their gear is so strong they don't care.\n\nNow for some design news. There's a growing conversation about what actually makes humans valuable in a world where AI is very, very good at making average work. One researcher put it bluntly: our job now is to break the rules on purpose, find inspiration in weird places, and advocate for humanity. It's not about doing the same thing faster—it's about knowing why you're doing something different.\n\nLast one touches something we've been dancing around all week. With AI speeding up design and development massively, accessibility testing's getting left behind. Level Access found that 61% of teams saw AI gains in design, but only 30% saw them in QA. That means you're shipping faster but checking less. And WebAIM's latest scan of the top million sites found accessibility errors actually went up 10% year-on-year. So that speed gains you, but it costs someone else.\n\nQuick toolkit check before you go. GitHub Copilot's new Adaptive code review automatically picks the right review depth for each pull request—light for routine stuff, deep for risky changes. And both Claude and GitHub Copilot now support MAI Code 2, a more powerful coding model for complex tasks like refactoring across files. Oh, and before I go, heard this one today: I'm reading a book about anti-gravity. It's impossible to put down.",
-    "mp3_path": "episodes/2026-11-18.mp3",
-    "mp3_bytes": 872064,
-    "pub_date": "2026-11-18T01:30:42.391136+00:00",
-    "stories": [
-      {
-        "headline": "Nvidia crushes earnings despite Jensen Huang drama",
-        "source": "TechCrunch AI",
-        "topic": "ai",
-        "link": "https://techcrunch.com/2026/11/17/nvidia-promises-that-revenue-will-keep-soaring-for-now/"
-      },
-      {
-        "headline": "Nvidia abandons China chip deal as export controls tighten",
-        "source": "TechCrunch AI",
-        "topic": "ai",
-        "link": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
-      },
-      {
-        "headline": "What makes humans valuable when AI gets the average right",
-        "source": "UX Collective",
-        "topic": "design",
-        "link": "https://uxdesign.cc/what-is-a-researchers-worth-ea14c95c6d12"
-      },
-      {
-        "headline": "AI speeds up design but leaves accessibility testing in the dust",
-        "source": "Smashing Magazine",
-        "topic": "design",
-        "link": "https://smashingmagazine.com/2026/11/ai-sped-up-build-how-can-accessibility-testing-keep-up/"
-      }
-    ],
-    "toolkit": [
-      {
-        "tool": "GitHub Copilot",
-        "link": "https://github.blog/changelog/2026-11-17-copilot-code-review-adaptive-effort-secret-detection-and-more"
-      },
-      {
-        "tool": "GitHub Copilot",
-        "link": "https://github.blog/changelog/2026-11-17-mai-code-2-and-mai-code-2-flash-in-github-copilot"
       }
     ]
   }
