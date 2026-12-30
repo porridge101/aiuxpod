@@ -1,5 +1,49 @@
 [
   {
+    "date": "2026-12-31",
+    "title": "AI UX Porridge - 2026-12-31",
+    "description": "Thursday, 31st of December. It's also National Champagne Day, so let's hope today's news doesn't leave you feeling flat. Right, to business... Google Docs keeps shoving Gemini in your face? You're not alone. TechCrunch has a walkthrough for turning off those pop-ups, and the fix is a bit buried. Go to Gmail settings, open the Workspace smart features menu, and you can switch off the lot in one go. Handy, if a bit annoying that it lives in Gmail.\n\nOn a related note... Ladybird, the independent browser, is now in alpha for Windows. It's the same engine as the macOS and Linux builds, so expect a few rough edges. Their team wants bug reports, and they're keen for them.\n\nNow, design... Fast Company has rounded up the design stories that defined 2026, and it's worth a skim. Joe Gebbia's work on government services is the one that stood out. Lastly... Medium's UX Research feed has a useful one on AI research. Stop asking users how they use AI. Ask to see their abandoned chats. Which, honestly, is a much better interview question than the usual one.\n\nLastly, a quick word on Meta. Its chief AI officer reportedly told founders humans are stupid. He's apologised and says the clips were taken out of context.\n\nQuick toolkit check before you go. Gmail's smart features settings are the place to switch off Gemini pop-ups across Google Workspace, so you don't have to chase them one app at a time. Oh, and before I go, heard this one today. I wish I could clean mirrors for a living. It's just something I can see myself doing. Catch you tomorrow.",
+    "mp3_path": "episodes/2026-12-31.mp3",
+    "mp3_bytes": 740448,
+    "pub_date": "2026-12-30T20:52:46.303593+00:00",
+    "stories": [
+      {
+        "headline": "Turning off Gemini pop-ups in Google Docs",
+        "source": "TechCrunch AI",
+        "topic": "tech",
+        "link": "https://techcrunch.com/2026/12/30/how-to-turn-off-ai-in-your-google-docs/"
+      },
+      {
+        "headline": "Ladybird browser arrives on Windows",
+        "source": "Hacker News (300+ points)",
+        "topic": "tech",
+        "link": "https://ladybird.org/posts/windows-alpha/"
+      },
+      {
+        "headline": "The design stories that defined 2026",
+        "source": "Fast Company Co.Design",
+        "topic": "design",
+        "link": "https://www.fastcompany.com/91659984/the-year-in-design-stories?partner=rss&utm_source=rss&utm_medium=feed&utm_campaign=rss+fastcompany&utm_content=rss"
+      },
+      {
+        "headline": "Ask to see abandoned AI chats",
+        "source": "Medium UX Research",
+        "topic": "design",
+        "link": "https://medium.com/@victoryocco/stop-asking-users-how-they-use-ai-ask-to-see-their-abandoned-chats-6cd84b7abacb?source=rss------ux_research-5"
+      },
+      {
+        "headline": "Meta's AI chief calls humans stupid",
+        "source": "The Verge AI",
+        "topic": "ai",
+        "link": "https://www.theverge.com/ai-artificial-intelligence/1063402/meta-ai-alexandr-wang-recording"
+      }
+    ],
+    "toolkit": [],
+    "joke": "I wish I could clean mirrors for a living. It's just something I can see myself doing.",
+    "national_day": "National Champagne Day",
+    "voice": "en-IN-PrabhatNeural"
+  },
+  {
     "date": "2026-12-30",
     "title": "AI UX Porridge - 2026-12-30",
     "description": "Wednesday, 30 December 2026. It's also National Bacon Day, so let's hope today's news doesn't leave you feeling a bit cured of anything. Sorry, I'll see myself out.\n\nBiggest story first. Anthropic pulled a hidden module out of the Claude Desktop app. It was called Umber Finch, and it quietly collected data about people's computers. A developer found it, people got upset, and Anthropic has now apologised and says it's deleting the data. The company also admitted the code went further than it needed to. Which, honestly, is the least you'd hope for.\n\nElsewhere, Microsoft tested AI coding agents against each other, and the ones with no boss did better. They decided for themselves who did what. Kind of a wild thing to hear, but it's a useful pattern to think about when you're designing agent workflows.\n\nFor the designers... Smashing Magazine ran a piece on manual versus automated accessibility testing. The short version is that each one misses things the other catches, so you really want both. Then there's a UX Collective piece on explaining what you rejected. Honestly, that's one of the most underrated design skills there is.\n\nTo wrap up the news... Sony has reportedly been training AI on PlayStation account data for months. The policy change was dated back to September, and the notice only went out recently. There's no clear way to opt out, which is the bit that should bother anyone building consent flows.\n\nQuick toolkit check before you go. Nothing new to report for your tools today, so let's get to the joke.\n\nOh, and before I go, heard this one today. What do you call a deer with no eyes? No eye deer. That's me - back tomorrow.",
@@ -1251,50 +1295,6 @@
       {
         "tool": "Claude",
         "link": "https://github.com/anthropics/claude-code/releases/tag/v2.1.329"
-      }
-    ]
-  },
-  {
-    "date": "2026-11-19",
-    "title": "AI UX Porridge - 2026-11-19",
-    "description": "Thursday, November 19th.\n\nIt's also Guinness World Records Day — which is fitting, because if there's one record nobody wants, it's being the CEO of a company having an affair with a suspected Chinese spy. So let's keep this one shorter.\n\nFirst up, Microsoft CEO Satya Nadella's been explaining why he offered buyouts to 60,000 employees. The short version: not replacing people with AI, but reorganizing so everyone becomes an AI manager instead. He gave the example of an 11-person team building Copilot, who build a software factory rather than the product itself. \"Founders are unbelievable,\" he said, \"but they're not gods, right? They also die.\"\n\nSpeaking of which, Nvidia's been in chaos since Jensen Huang stepped down over personal scandals. Interim CEO Colette Kress is now reassuring the 49,000-person workforce with pay raises and equity bumps coming in December. She's deployed the catchphrase \"We've got this\" three times in 24 hours, which — and I say this gently — is usually a sign you don't, in fact, have this. But honestly, Nvidia's profitability is so staggering that the company will probably be fine regardless.\n\nNow for some design news. Schools across the US are rebelling against Google's move to force Gemini AI features onto students. New York, LA, and Chicago are all threatening to ditch Google Search entirely if the company won't let them disable AI without losing search altogether. Google's framing it as \"deeply integrated,\" but educators are calling it extortion.\n\nLast one: a startup called Osmo claims its AI model has achieved human-level smell detection. They've trained it on thousands of human descriptions of odors to create what they're calling the world's first foundation model for scent. It's already beating in-house perfumers at consumer goods companies, and could eventually help diagnose diseases or detect threats at airports. Which is wild — we went from teaching AI to see and talk, and now we're teaching it to smell.\n\nThat's the news.\n\nQuick toolkit check before you go. GitHub Copilot just added eight new service connectors including Supabase, Box, and Calendly, so you can ask it to check your database schema or manage tasks without switching apps. Also, Gemini 4 Neon is now live in Copilot for all paid plans — it's faster and cheaper than Carbon for coding work.\n\nOh, and before I go, heard this one today: Why don't skeletons fight each other? They don't have the guts. Classic setup, terrible punchline — just the way we like it.\n\nRight, that's your lot. Have a good one.",
-    "mp3_path": "episodes/2026-11-19.mp3",
-    "mp3_bytes": 901008,
-    "pub_date": "2026-11-19T00:57:51.646891+00:00",
-    "stories": [
-      {
-        "headline": "Microsoft's AI reorganization: everyone becomes a manager",
-        "source": "TechCrunch AI",
-        "topic": "ai",
-        "link": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-explains-why-he-asked-60k-employees-to-quit/"
-      },
-      {
-        "headline": "Nvidia interim CEO rallies staff",
-        "source": "Wired AI",
-        "topic": "ai",
-        "link": "https://www.wired.com/story/guys-really-we-got-this/"
-      },
-      {
-        "headline": "Schools rebel: Google rethinks AI-or-nothing Search ultimatum",
-        "source": "The Verge AI",
-        "topic": "ai",
-        "link": "https://www.theverge.com/ai-artificial-intelligence/1037151/school-districts-ditching-google"
-      },
-      {
-        "headline": "Osmo's AI nose claims human-level smell detection",
-        "source": "MIT Technology Review AI",
-        "topic": "ai",
-        "link": "https://www.technologyreview.com/2026/11/18/1148816/smell-startup-osmo-ai-nose-good-as-humans/"
-      }
-    ],
-    "toolkit": [
-      {
-        "tool": "GitHub Copilot",
-        "link": "https://github.blog/changelog/2026-11-18-connect-supabase-box-calendly-and-more-to-copilot"
-      },
-      {
-        "tool": "GitHub Copilot",
-        "link": "https://github.blog/changelog/2026-11-18-gemini-4-neon-in-github-copilot"
       }
     ]
   }
